@@ -1,0 +1,4980 @@
+{
+  "meta": {
+    "generated_at": "2026-04-15T00:43:04.873Z",
+    "total_emojis": 97,
+    "model_order": [
+      "opus-4.6",
+      "gemini-flash-lite",
+      "gpt-5",
+      "llama-3.3-70b"
+    ],
+    "model_labels": {
+      "opus-4.6": "Opus 4.6",
+      "gemini-flash-lite": "Gemini Flash-lite",
+      "gpt-5": "GPT-5",
+      "llama-3.3-70b": "Llama 3.3 70B"
+    },
+    "tier_thresholds": {
+      "precise": ">= 0.70",
+      "usable": "0.40 – 0.70",
+      "ambiguous": "0.20 – 0.40",
+      "vague": "< 0.20"
+    },
+    "tier_distribution": {
+      "precise": 3,
+      "usable": 46,
+      "ambiguous": 44,
+      "vague": 4
+    },
+    "distance_matrix": {
+      "opus-4.6": {
+        "opus-4.6": 1,
+        "gemini-flash-lite": 0.367,
+        "gpt-5": 0.613,
+        "llama-3.3-70b": 0.388
+      },
+      "gemini-flash-lite": {
+        "opus-4.6": 0.367,
+        "gemini-flash-lite": 1,
+        "gpt-5": 0.385,
+        "llama-3.3-70b": 0.302
+      },
+      "gpt-5": {
+        "opus-4.6": 0.613,
+        "gemini-flash-lite": 0.385,
+        "gpt-5": 1,
+        "llama-3.3-70b": 0.394
+      },
+      "llama-3.3-70b": {
+        "opus-4.6": 0.388,
+        "gemini-flash-lite": 0.302,
+        "gpt-5": 0.394,
+        "llama-3.3-70b": 1
+      }
+    },
+    "lingua_franca": [
+      {
+        "emoji": "⏰",
+        "jaccard": 0.714,
+        "common": [
+          "alarm",
+          "clock",
+          "time"
+        ]
+      },
+      {
+        "emoji": "🧠",
+        "jaccard": 0.833,
+        "common": [
+          "mind",
+          "smart",
+          "think",
+          "intelligence"
+        ]
+      },
+      {
+        "emoji": "🌊",
+        "jaccard": 0.833,
+        "common": [
+          "wave",
+          "ocean",
+          "water",
+          "sea"
+        ]
+      }
+    ],
+    "where_llama_disagrees_most": [
+      {
+        "emoji": "🪥",
+        "before_j3": 0.778,
+        "after_j4": 0.389,
+        "delta": -0.389,
+        "llama_unique_words": [
+          "mushroom",
+          "fungi",
+          "forest",
+          "nature",
+          "growth"
+        ]
+      },
+      {
+        "emoji": "🥖",
+        "before_j3": 0.587,
+        "after_j4": 0.294,
+        "delta": -0.294,
+        "llama_unique_words": [
+          "popcorn",
+          "movie",
+          "cinema",
+          "snack",
+          "kernel"
+        ]
+      },
+      {
+        "emoji": "⏰",
+        "before_j3": 1,
+        "after_j4": 0.714,
+        "delta": -0.286,
+        "llama_unique_words": [
+          "timer",
+          "schedule"
+        ]
+      },
+      {
+        "emoji": "🌙",
+        "before_j3": 0.619,
+        "after_j4": 0.365,
+        "delta": -0.254,
+        "llama_unique_words": [
+          "space",
+          "stars",
+          "galaxy",
+          "universe"
+        ]
+      },
+      {
+        "emoji": "🧯",
+        "before_j3": 0.448,
+        "after_j4": 0.224,
+        "delta": -0.224,
+        "llama_unique_words": [
+          "broom",
+          "sweep",
+          "clean",
+          "dust",
+          "mop"
+        ]
+      },
+      {
+        "emoji": "🌹",
+        "before_j3": 0.619,
+        "after_j4": 0.411,
+        "delta": -0.208,
+        "llama_unique_words": [
+          "pink",
+          "garden",
+          "blossom"
+        ]
+      },
+      {
+        "emoji": "🛐",
+        "before_j3": 0.448,
+        "after_j4": 0.243,
+        "delta": -0.206,
+        "llama_unique_words": [
+          "temple",
+          "japan",
+          "buddhist",
+          "zen"
+        ]
+      },
+      {
+        "emoji": "🕌",
+        "before_j3": 0.778,
+        "after_j4": 0.573,
+        "delta": -0.204,
+        "llama_unique_words": [
+          "arabic",
+          "minaret"
+        ]
+      },
+      {
+        "emoji": "🤝",
+        "before_j3": 0.508,
+        "after_j4": 0.31,
+        "delta": -0.198,
+        "llama_unique_words": [
+          "friendship",
+          "unity",
+          "cooperation",
+          "teamwork"
+        ]
+      },
+      {
+        "emoji": "🪒",
+        "before_j3": 0.389,
+        "after_j4": 0.194,
+        "delta": -0.194,
+        "llama_unique_words": [
+          "hammer",
+          "tool",
+          "carpentry",
+          "wood",
+          "mallet"
+        ]
+      }
+    ],
+    "worst5": [
+      {
+        "emoji": "🧿",
+        "jaccard": 0.132,
+        "tier": "vague"
+      },
+      {
+        "emoji": "🪜",
+        "jaccard": 0.185,
+        "tier": "vague"
+      },
+      {
+        "emoji": "🚭",
+        "jaccard": 0.192,
+        "tier": "vague"
+      },
+      {
+        "emoji": "🪒",
+        "jaccard": 0.194,
+        "tier": "vague"
+      },
+      {
+        "emoji": "🫠",
+        "jaccard": 0.204,
+        "tier": "ambiguous"
+      }
+    ],
+    "prompt_hint_safety": {
+      "source_experiment": "experiments/emoji-tag-summary-quality",
+      "total_n": 286,
+      "b_raw_overall": {
+        "n": 118,
+        "mean": 2.788,
+        "ci": [
+          2.63,
+          2.946
+        ],
+        "verdict": "raw hint 顯著傷品質"
+      },
+      "b2_overall": {
+        "n": 168,
+        "mean": 3.554,
+        "ci": [
+          3.382,
+          3.725
+        ],
+        "verdict": "mitigation 顯著提升品質"
+      },
+      "tested_emojis": [
+        "🕌",
+        "⏰",
+        "🧠",
+        "🔥",
+        "🪥",
+        "🌊"
+      ],
+      "mitigation_recipe": "這篇屬於 {emoji} 類別（{description}），但請保留所有具體資訊（日期、地點、人名、金額、數量、品項、樓層等），不要為了類別風格而犧牲細節。",
+      "production_deployed": {
+        "project": "ainews-pipeline",
+        "version": "v3.35.2",
+        "risky_tags": [
+          "🕌",
+          "⏰",
+          "🧠",
+          "🌊",
+          "🪥"
+        ],
+        "mode": "selective",
+        "rollout_pct": 100,
+        "note": "5/6 類加 mitigation 上線，🔥 走 baseline"
+      },
+      "safety_meaning": {
+        "recommended_with_mitigation": "加 emoji hint 搭配 mitigation prompt 顯著提升 AI 摘要品質；單獨加 raw hint 會 anchoring",
+        "avoid_mitigation": "加 mitigation 反而傷品質（唯一一類），建議走 baseline 或不加 emoji",
+        "untested": "尚未做 prompt hint 實驗，只有跨模型 convergence 資料"
+      }
+    }
+  },
+  "records": [
+    {
+      "emoji": "🧠",
+      "jaccard": 0.833,
+      "tier": "precise",
+      "models": {
+        "opus-4.6": [
+          "brain",
+          "mind",
+          "smart",
+          "think",
+          "intelligence"
+        ],
+        "gemini-flash-lite": [
+          "mind",
+          "think",
+          "smart",
+          "intelligence",
+          "head"
+        ],
+        "gpt-5": [
+          "brain",
+          "mind",
+          "smart",
+          "think",
+          "intelligence"
+        ],
+        "llama-3.3-70b": [
+          "brain",
+          "mind",
+          "think",
+          "smart",
+          "intelligence"
+        ]
+      },
+      "common_all": [
+        "mind",
+        "smart",
+        "think",
+        "intelligence"
+      ],
+      "advisory": "可安全用於 AI metadata / Prompt / Header — 4 家主流模型共識高。",
+      "prompt_hint": {
+        "safety": "recommended_with_mitigation",
+        "b_raw_mean": 2.8,
+        "b_raw_n": 20,
+        "b2_mean": 3.475,
+        "b2_n": 40,
+        "b2_ci": [
+          3.11,
+          3.84
+        ],
+        "note": "科技類 — raw hint 未達顯著，但 n=40 擴大後 mitigation 達顯著勝"
+      }
+    },
+    {
+      "emoji": "🌊",
+      "jaccard": 0.833,
+      "tier": "precise",
+      "models": {
+        "opus-4.6": [
+          "wave",
+          "ocean",
+          "water",
+          "sea",
+          "surf"
+        ],
+        "gemini-flash-lite": [
+          "sea",
+          "ocean",
+          "water",
+          "surf",
+          "wave"
+        ],
+        "gpt-5": [
+          "wave",
+          "ocean",
+          "water",
+          "sea",
+          "surf"
+        ],
+        "llama-3.3-70b": [
+          "ocean",
+          "wave",
+          "sea",
+          "water",
+          "beach"
+        ]
+      },
+      "common_all": [
+        "wave",
+        "ocean",
+        "water",
+        "sea"
+      ],
+      "advisory": "可安全用於 AI metadata / Prompt / Header — 4 家主流模型共識高。",
+      "prompt_hint": {
+        "safety": "recommended_with_mitigation",
+        "b_raw_mean": 2.94,
+        "b_raw_n": 18,
+        "b2_mean": 3.538,
+        "b2_n": 13,
+        "b2_ci": [
+          3.01,
+          4.06
+        ],
+        "retroactive_n": 7,
+        "retroactive_mean": 4.71,
+        "note": "趨勢類 — raw 未達，mitigation 顯著勝；同文章 retroactive 7/7 勝"
+      }
+    },
+    {
+      "emoji": "⏰",
+      "jaccard": 0.714,
+      "tier": "precise",
+      "models": {
+        "opus-4.6": [
+          "alarm",
+          "clock",
+          "time",
+          "wake",
+          "morning"
+        ],
+        "gemini-flash-lite": [
+          "time",
+          "wake",
+          "morning",
+          "alarm",
+          "clock"
+        ],
+        "gpt-5": [
+          "alarm",
+          "clock",
+          "time",
+          "wake",
+          "morning"
+        ],
+        "llama-3.3-70b": [
+          "time",
+          "clock",
+          "alarm",
+          "timer",
+          "schedule"
+        ]
+      },
+      "common_all": [
+        "alarm",
+        "clock",
+        "time"
+      ],
+      "advisory": "可安全用於 AI metadata / Prompt / Header — 4 家主流模型共識高。",
+      "prompt_hint": {
+        "safety": "recommended_with_mitigation",
+        "b_raw_mean": 2.45,
+        "b_raw_n": 20,
+        "b2_mean": 3.9,
+        "b2_n": 40,
+        "b2_ci": [
+          3.57,
+          4.23
+        ],
+        "note": "時效類 — raw hint 顯著負（CI 下界 2.12），mitigation 翻為顯著勝（n=40 擴大後 CI 最寬）"
+      }
+    },
+    {
+      "emoji": "💋",
+      "jaccard": 0.627,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "kiss",
+          "lips",
+          "lipstick",
+          "love",
+          "red"
+        ],
+        "gemini-flash-lite": [
+          "kiss",
+          "love",
+          "romance",
+          "lips",
+          "red"
+        ],
+        "gpt-5": [
+          "kiss",
+          "lips",
+          "love",
+          "romance",
+          "lipstick"
+        ],
+        "llama-3.3-70b": [
+          "kiss",
+          "lips",
+          "love",
+          "romance",
+          "passion"
+        ]
+      },
+      "common_all": [
+        "kiss",
+        "lips",
+        "love"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🧪",
+      "jaccard": 0.603,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "chemistry",
+          "lab",
+          "science",
+          "experiment",
+          "test"
+        ],
+        "gemini-flash-lite": [
+          "science",
+          "lab",
+          "experiment",
+          "chemical",
+          "research"
+        ],
+        "gpt-5": [
+          "science",
+          "experiment",
+          "chemistry",
+          "lab",
+          "test"
+        ],
+        "llama-3.3-70b": [
+          "test",
+          "tube",
+          "science",
+          "lab",
+          "experiment"
+        ]
+      },
+      "common_all": [
+        "lab",
+        "science",
+        "experiment"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🔥",
+      "jaccard": 0.603,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "fire",
+          "hot",
+          "flame",
+          "lit",
+          "burn"
+        ],
+        "gemini-flash-lite": [
+          "hot",
+          "burn",
+          "flame",
+          "heat",
+          "fire"
+        ],
+        "gpt-5": [
+          "fire",
+          "hot",
+          "lit",
+          "flame",
+          "burn"
+        ],
+        "llama-3.3-70b": [
+          "fire",
+          "hot",
+          "flame",
+          "passion",
+          "burning"
+        ]
+      },
+      "common_all": [
+        "fire",
+        "hot",
+        "flame"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "avoid_mitigation",
+        "b_raw_mean": 3,
+        "b_raw_n": 20,
+        "b2_mean": 2.375,
+        "b2_n": 16,
+        "b2_ci": [
+          1.94,
+          2.81
+        ],
+        "note": "熱門類 — 唯一 mitigation 顯著敗的類別（CI 上界 2.81 < 3）。raw hint 中性，但加 mitigation 反而傷品質 — 永久排除 mitigation"
+      }
+    },
+    {
+      "emoji": "🧙",
+      "jaccard": 0.603,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "wizard",
+          "magic",
+          "mage",
+          "sorcerer",
+          "wand"
+        ],
+        "gemini-flash-lite": [
+          "magic",
+          "wizard",
+          "spell",
+          "sorcerer",
+          "fantasy"
+        ],
+        "gpt-5": [
+          "wizard",
+          "magic",
+          "spell",
+          "fantasy",
+          "mage"
+        ],
+        "llama-3.3-70b": [
+          "wizard",
+          "magic",
+          "fantasy",
+          "spell",
+          "sorcerer"
+        ]
+      },
+      "common_all": [
+        "wizard",
+        "magic"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "⚖️",
+      "jaccard": 0.587,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "justice",
+          "balance",
+          "law",
+          "scales",
+          "fairness"
+        ],
+        "gemini-flash-lite": [
+          "justice",
+          "balance",
+          "law",
+          "weigh",
+          "court"
+        ],
+        "gpt-5": [
+          "justice",
+          "balance",
+          "law",
+          "fairness",
+          "court"
+        ],
+        "llama-3.3-70b": [
+          "justice",
+          "law",
+          "balance",
+          "scale",
+          "fairness"
+        ]
+      },
+      "common_all": [
+        "justice",
+        "balance",
+        "law"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🕯️",
+      "jaccard": 0.587,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "candle",
+          "light",
+          "flame",
+          "wax",
+          "vigil"
+        ],
+        "gemini-flash-lite": [
+          "light",
+          "flame",
+          "wax",
+          "dark",
+          "prayer"
+        ],
+        "gpt-5": [
+          "candle",
+          "light",
+          "wax",
+          "flame",
+          "prayer"
+        ],
+        "llama-3.3-70b": [
+          "candle",
+          "light",
+          "wax",
+          "flame",
+          "lantern"
+        ]
+      },
+      "common_all": [
+        "light",
+        "flame",
+        "wax"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🎯",
+      "jaccard": 0.587,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "target",
+          "bullseye",
+          "goal",
+          "aim",
+          "dart"
+        ],
+        "gemini-flash-lite": [
+          "target",
+          "goal",
+          "aim",
+          "bullseye",
+          "accuracy"
+        ],
+        "gpt-5": [
+          "target",
+          "goal",
+          "focus",
+          "bullseye",
+          "aim"
+        ],
+        "llama-3.3-70b": [
+          "target",
+          "bullseye",
+          "aim",
+          "focus",
+          "precision"
+        ]
+      },
+      "common_all": [
+        "target",
+        "bullseye",
+        "aim"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "💦",
+      "jaccard": 0.587,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "sweat",
+          "water",
+          "splash",
+          "drops",
+          "wet"
+        ],
+        "gemini-flash-lite": [
+          "water",
+          "sweat",
+          "wet",
+          "liquid",
+          "splash"
+        ],
+        "gpt-5": [
+          "water",
+          "sweat",
+          "wet",
+          "splash",
+          "droplets"
+        ],
+        "llama-3.3-70b": [
+          "water",
+          "liquid",
+          "drop",
+          "splash",
+          "wet"
+        ]
+      },
+      "common_all": [
+        "water",
+        "splash",
+        "wet"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🔭",
+      "jaccard": 0.573,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "telescope",
+          "space",
+          "stars",
+          "astronomy",
+          "observe"
+        ],
+        "gemini-flash-lite": [
+          "space",
+          "stars",
+          "far",
+          "observe",
+          "view"
+        ],
+        "gpt-5": [
+          "telescope",
+          "space",
+          "astronomy",
+          "stars",
+          "observe"
+        ],
+        "llama-3.3-70b": [
+          "telescope",
+          "space",
+          "stars",
+          "galaxy",
+          "astronomy"
+        ]
+      },
+      "common_all": [
+        "space",
+        "stars"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🍀",
+      "jaccard": 0.573,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "luck",
+          "clover",
+          "irish",
+          "green",
+          "fortune"
+        ],
+        "gemini-flash-lite": [
+          "luck",
+          "lucky",
+          "fortune",
+          "ireland",
+          "green"
+        ],
+        "gpt-5": [
+          "luck",
+          "clover",
+          "irish",
+          "green",
+          "fortune"
+        ],
+        "llama-3.3-70b": [
+          "luck",
+          "irish",
+          "green",
+          "clover",
+          "shamrock"
+        ]
+      },
+      "common_all": [
+        "luck",
+        "green"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🕌",
+      "jaccard": 0.573,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "mosque",
+          "islam",
+          "muslim",
+          "religion",
+          "prayer"
+        ],
+        "gemini-flash-lite": [
+          "islam",
+          "muslim",
+          "religion",
+          "building",
+          "prayer"
+        ],
+        "gpt-5": [
+          "mosque",
+          "islam",
+          "muslim",
+          "prayer",
+          "religion"
+        ],
+        "llama-3.3-70b": [
+          "mosque",
+          "islam",
+          "muslim",
+          "arabic",
+          "minaret"
+        ]
+      },
+      "common_all": [
+        "islam",
+        "muslim"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "recommended_with_mitigation",
+        "b_raw_mean": 2.55,
+        "b_raw_n": 20,
+        "b2_mean": 3.474,
+        "b2_n": 19,
+        "b2_ci": [
+          3.04,
+          3.91
+        ],
+        "retroactive_n": 9,
+        "retroactive_mean": 5,
+        "note": "文化/傳統類 — raw hint 強烈 anchoring（CI 下界 2.19）；mitigation 翻為顯著勝，同文章 retroactive 9/9 絕對勝"
+      }
+    },
+    {
+      "emoji": "⚡",
+      "jaccard": 0.563,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "lightning",
+          "electric",
+          "power",
+          "fast",
+          "energy"
+        ],
+        "gemini-flash-lite": [
+          "electricity",
+          "power",
+          "energy",
+          "shock",
+          "lightning"
+        ],
+        "gpt-5": [
+          "lightning",
+          "power",
+          "electric",
+          "energy",
+          "fast"
+        ],
+        "llama-3.3-70b": [
+          "lightning",
+          "energy",
+          "power",
+          "speed",
+          "electricity"
+        ]
+      },
+      "common_all": [
+        "lightning",
+        "power",
+        "energy"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "👑",
+      "jaccard": 0.548,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "crown",
+          "king",
+          "queen",
+          "royal",
+          "royalty"
+        ],
+        "gemini-flash-lite": [
+          "king",
+          "queen",
+          "royal",
+          "power",
+          "monarchy"
+        ],
+        "gpt-5": [
+          "crown",
+          "king",
+          "queen",
+          "royal",
+          "power"
+        ],
+        "llama-3.3-70b": [
+          "king",
+          "crown",
+          "royal",
+          "power",
+          "monarch"
+        ]
+      },
+      "common_all": [
+        "king",
+        "royal"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "💅",
+      "jaccard": 0.548,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "nails",
+          "manicure",
+          "sassy",
+          "polish",
+          "beauty"
+        ],
+        "gemini-flash-lite": [
+          "nails",
+          "manicure",
+          "beauty",
+          "polish",
+          "color"
+        ],
+        "gpt-5": [
+          "nails",
+          "manicure",
+          "polish",
+          "beauty",
+          "sass"
+        ],
+        "llama-3.3-70b": [
+          "nail",
+          "beauty",
+          "salon",
+          "polish",
+          "manicure"
+        ]
+      },
+      "common_all": [
+        "manicure",
+        "polish",
+        "beauty"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🌐",
+      "jaccard": 0.548,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "globe",
+          "world",
+          "internet",
+          "earth",
+          "web"
+        ],
+        "gemini-flash-lite": [
+          "world",
+          "earth",
+          "global",
+          "internet",
+          "network"
+        ],
+        "gpt-5": [
+          "globe",
+          "internet",
+          "world",
+          "web",
+          "global"
+        ],
+        "llama-3.3-70b": [
+          "internet",
+          "globe",
+          "world",
+          "network",
+          "earth"
+        ]
+      },
+      "common_all": [
+        "world",
+        "internet"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "📦",
+      "jaccard": 0.518,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "box",
+          "package",
+          "delivery",
+          "shipping",
+          "cardboard"
+        ],
+        "gemini-flash-lite": [
+          "box",
+          "ship",
+          "delivery",
+          "mail",
+          "parcel"
+        ],
+        "gpt-5": [
+          "box",
+          "package",
+          "delivery",
+          "shipping",
+          "parcel"
+        ],
+        "llama-3.3-70b": [
+          "package",
+          "delivery",
+          "box",
+          "mail",
+          "parcel"
+        ]
+      },
+      "common_all": [
+        "box",
+        "delivery"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🧵",
+      "jaccard": 0.518,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "thread",
+          "sewing",
+          "string",
+          "spool",
+          "needle"
+        ],
+        "gemini-flash-lite": [
+          "sewing",
+          "needle",
+          "fabric",
+          "yarn",
+          "stitch"
+        ],
+        "gpt-5": [
+          "thread",
+          "sewing",
+          "needle",
+          "fabric",
+          "stitch"
+        ],
+        "llama-3.3-70b": [
+          "thread",
+          "yarn",
+          "needle",
+          "fabric",
+          "sewing"
+        ]
+      },
+      "common_all": [
+        "sewing",
+        "needle"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🧊",
+      "jaccard": 0.518,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "ice",
+          "cube",
+          "cold",
+          "frozen",
+          "water"
+        ],
+        "gemini-flash-lite": [
+          "cold",
+          "frozen",
+          "drink",
+          "water",
+          "chill"
+        ],
+        "gpt-5": [
+          "ice",
+          "cold",
+          "frozen",
+          "cube",
+          "chill"
+        ],
+        "llama-3.3-70b": [
+          "ice",
+          "cube",
+          "cold",
+          "frosty",
+          "frozen"
+        ]
+      },
+      "common_all": [
+        "cold",
+        "frozen"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "☪️",
+      "jaccard": 0.508,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "islam",
+          "muslim",
+          "crescent",
+          "religion",
+          "star"
+        ],
+        "gemini-flash-lite": [
+          "islam",
+          "muslim",
+          "religion",
+          "moon",
+          "star"
+        ],
+        "gpt-5": [
+          "islam",
+          "muslim",
+          "crescent",
+          "faith",
+          "religion"
+        ],
+        "llama-3.3-70b": [
+          "islam",
+          "muslim",
+          "crescent",
+          "moon",
+          "arabic"
+        ]
+      },
+      "common_all": [
+        "islam",
+        "muslim"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🌸",
+      "jaccard": 0.508,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "cherry",
+          "blossom",
+          "flower",
+          "pink",
+          "spring"
+        ],
+        "gemini-flash-lite": [
+          "flower",
+          "spring",
+          "japan",
+          "pink",
+          "bloom"
+        ],
+        "gpt-5": [
+          "blossom",
+          "flower",
+          "spring",
+          "pink",
+          "petals"
+        ],
+        "llama-3.3-70b": [
+          "flower",
+          "cherry",
+          "blossom",
+          "pink",
+          "japan"
+        ]
+      },
+      "common_all": [
+        "flower",
+        "pink"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🪩",
+      "jaccard": 0.504,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "disco",
+          "ball",
+          "party",
+          "dance",
+          "mirror"
+        ],
+        "gemini-flash-lite": [
+          "party",
+          "dance",
+          "music",
+          "glitter",
+          "celebrate"
+        ],
+        "gpt-5": [
+          "disco",
+          "party",
+          "dance",
+          "glitter",
+          "music"
+        ],
+        "llama-3.3-70b": [
+          "party",
+          "disco",
+          "ball",
+          "dance",
+          "mirror"
+        ]
+      },
+      "common_all": [
+        "party",
+        "dance"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🩺",
+      "jaccard": 0.494,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "stethoscope",
+          "doctor",
+          "medical",
+          "health",
+          "hospital"
+        ],
+        "gemini-flash-lite": [
+          "doctor",
+          "health",
+          "heart",
+          "listen",
+          "medical"
+        ],
+        "gpt-5": [
+          "doctor",
+          "medical",
+          "health",
+          "hospital",
+          "stethoscope"
+        ],
+        "llama-3.3-70b": [
+          "nurse",
+          "doctor",
+          "hospital",
+          "medical",
+          "uniform"
+        ]
+      },
+      "common_all": [
+        "doctor",
+        "medical"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "☢️",
+      "jaccard": 0.488,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "radiation",
+          "nuclear",
+          "danger",
+          "radioactive",
+          "hazard"
+        ],
+        "gemini-flash-lite": [
+          "danger",
+          "hazard",
+          "nuclear",
+          "radiation",
+          "warning"
+        ],
+        "gpt-5": [
+          "radioactive",
+          "nuclear",
+          "danger",
+          "radiation",
+          "warning"
+        ],
+        "llama-3.3-70b": [
+          "nuclear",
+          "radioactive",
+          "toxic",
+          "hazard",
+          "poison"
+        ]
+      },
+      "common_all": [
+        "nuclear"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🐸",
+      "jaccard": 0.478,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "frog",
+          "toad",
+          "green",
+          "pepe",
+          "amphibian"
+        ],
+        "gemini-flash-lite": [
+          "amphibian",
+          "green",
+          "jump",
+          "pond",
+          "croak"
+        ],
+        "gpt-5": [
+          "frog",
+          "green",
+          "amphibian",
+          "pepe",
+          "pond"
+        ],
+        "llama-3.3-70b": [
+          "frog",
+          "green",
+          "jump",
+          "amphibian",
+          "toad"
+        ]
+      },
+      "common_all": [
+        "green",
+        "amphibian"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🍵",
+      "jaccard": 0.471,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "tea",
+          "matcha",
+          "green",
+          "drink",
+          "cup"
+        ],
+        "gemini-flash-lite": [
+          "tea",
+          "drink",
+          "hot",
+          "beverage",
+          "cup"
+        ],
+        "gpt-5": [
+          "tea",
+          "matcha",
+          "green",
+          "drink",
+          "cup"
+        ],
+        "llama-3.3-70b": [
+          "tea",
+          "green",
+          "japan",
+          "matcha",
+          "steaming"
+        ]
+      },
+      "common_all": [
+        "tea"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🐛",
+      "jaccard": 0.468,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "bug",
+          "caterpillar",
+          "worm",
+          "insect",
+          "crawl"
+        ],
+        "gemini-flash-lite": [
+          "insect",
+          "crawl",
+          "small",
+          "nature",
+          "pest"
+        ],
+        "gpt-5": [
+          "bug",
+          "caterpillar",
+          "insect",
+          "worm",
+          "larva"
+        ],
+        "llama-3.3-70b": [
+          "caterpillar",
+          "worm",
+          "insect",
+          "bug",
+          "larva"
+        ]
+      },
+      "common_all": [
+        "insect"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "👻",
+      "jaccard": 0.468,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "ghost",
+          "spooky",
+          "halloween",
+          "boo",
+          "scary"
+        ],
+        "gemini-flash-lite": [
+          "spirit",
+          "spooky",
+          "halloween",
+          "scary",
+          "phantom"
+        ],
+        "gpt-5": [
+          "ghost",
+          "spooky",
+          "halloween",
+          "spirit",
+          "boo"
+        ],
+        "llama-3.3-70b": [
+          "ghost",
+          "spooky",
+          "scary",
+          "spirit",
+          "haunted"
+        ]
+      },
+      "common_all": [
+        "spooky"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "⚓",
+      "jaccard": 0.448,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "anchor",
+          "boat",
+          "ship",
+          "sea",
+          "navy"
+        ],
+        "gemini-flash-lite": [
+          "ship",
+          "sea",
+          "hold",
+          "boat",
+          "navy"
+        ],
+        "gpt-5": [
+          "anchor",
+          "ship",
+          "sea",
+          "navy",
+          "stability"
+        ],
+        "llama-3.3-70b": [
+          "anchor",
+          "ship",
+          "boat",
+          "harbor",
+          "moor"
+        ]
+      },
+      "common_all": [
+        "ship"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🔑",
+      "jaccard": 0.448,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "key",
+          "lock",
+          "unlock",
+          "secret",
+          "solution"
+        ],
+        "gemini-flash-lite": [
+          "lock",
+          "open",
+          "unlock",
+          "access",
+          "door"
+        ],
+        "gpt-5": [
+          "key",
+          "lock",
+          "access",
+          "unlock",
+          "secret"
+        ],
+        "llama-3.3-70b": [
+          "key",
+          "lock",
+          "password",
+          "secret",
+          "access"
+        ]
+      },
+      "common_all": [
+        "lock"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "❤️",
+      "jaccard": 0.448,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "love",
+          "heart",
+          "red",
+          "romance",
+          "valentine"
+        ],
+        "gemini-flash-lite": [
+          "love",
+          "heart",
+          "care",
+          "emotion",
+          "passion"
+        ],
+        "gpt-5": [
+          "love",
+          "heart",
+          "romance",
+          "affection",
+          "red"
+        ],
+        "llama-3.3-70b": [
+          "love",
+          "heart",
+          "romance",
+          "passion",
+          "affection"
+        ]
+      },
+      "common_all": [
+        "love",
+        "heart"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "✡️",
+      "jaccard": 0.448,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "judaism",
+          "jewish",
+          "star",
+          "david",
+          "religion"
+        ],
+        "gemini-flash-lite": [
+          "jewish",
+          "israel",
+          "religion",
+          "symbol",
+          "david"
+        ],
+        "gpt-5": [
+          "judaism",
+          "jewish",
+          "star",
+          "faith",
+          "religion"
+        ],
+        "llama-3.3-70b": [
+          "judaism",
+          "star",
+          "david",
+          "jewish",
+          "hebrew"
+        ]
+      },
+      "common_all": [
+        "jewish"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🦋",
+      "jaccard": 0.448,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "butterfly",
+          "wings",
+          "transformation",
+          "beautiful",
+          "nature"
+        ],
+        "gemini-flash-lite": [
+          "insect",
+          "fly",
+          "wings",
+          "beautiful",
+          "nature"
+        ],
+        "gpt-5": [
+          "butterfly",
+          "beauty",
+          "nature",
+          "wings",
+          "transformation"
+        ],
+        "llama-3.3-70b": [
+          "butterfly",
+          "wings",
+          "beautiful",
+          "transformation",
+          "freedom"
+        ]
+      },
+      "common_all": [
+        "wings"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "👁️",
+      "jaccard": 0.448,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "eye",
+          "see",
+          "watch",
+          "look",
+          "vision"
+        ],
+        "gemini-flash-lite": [
+          "see",
+          "look",
+          "watch",
+          "observe",
+          "vision"
+        ],
+        "gpt-5": [
+          "eye",
+          "vision",
+          "sight",
+          "watch",
+          "seeing"
+        ],
+        "llama-3.3-70b": [
+          "eye",
+          "see",
+          "watch",
+          "look",
+          "gaze"
+        ]
+      },
+      "common_all": [
+        "watch"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🚀",
+      "jaccard": 0.438,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "rocket",
+          "space",
+          "launch",
+          "fast",
+          "moon"
+        ],
+        "gemini-flash-lite": [
+          "space",
+          "launch",
+          "travel",
+          "fast",
+          "future"
+        ],
+        "gpt-5": [
+          "rocket",
+          "space",
+          "launch",
+          "fast",
+          "ship"
+        ],
+        "llama-3.3-70b": [
+          "space",
+          "rocket",
+          "launch",
+          "astronaut",
+          "galaxy"
+        ]
+      },
+      "common_all": [
+        "space",
+        "launch"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "💎",
+      "jaccard": 0.438,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "diamond",
+          "gem",
+          "jewel",
+          "precious",
+          "ring"
+        ],
+        "gemini-flash-lite": [
+          "diamond",
+          "jewel",
+          "precious",
+          "sparkle",
+          "clear"
+        ],
+        "gpt-5": [
+          "diamond",
+          "gem",
+          "luxury",
+          "shine",
+          "jewel"
+        ],
+        "llama-3.3-70b": [
+          "diamond",
+          "gem",
+          "jewel",
+          "luxury",
+          "sparkle"
+        ]
+      },
+      "common_all": [
+        "diamond",
+        "jewel"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🌱",
+      "jaccard": 0.438,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "seedling",
+          "plant",
+          "grow",
+          "sprout",
+          "green"
+        ],
+        "gemini-flash-lite": [
+          "plant",
+          "grow",
+          "green",
+          "nature",
+          "life"
+        ],
+        "gpt-5": [
+          "plant",
+          "growth",
+          "sprout",
+          "green",
+          "nature"
+        ],
+        "llama-3.3-70b": [
+          "plant",
+          "green",
+          "growth",
+          "seed",
+          "sprout"
+        ]
+      },
+      "common_all": [
+        "plant",
+        "green"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🌞",
+      "jaccard": 0.438,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "sun",
+          "sunny",
+          "bright",
+          "warm",
+          "day"
+        ],
+        "gemini-flash-lite": [
+          "sun",
+          "bright",
+          "hot",
+          "summer",
+          "day"
+        ],
+        "gpt-5": [
+          "sun",
+          "happy",
+          "warm",
+          "bright",
+          "smile"
+        ],
+        "llama-3.3-70b": [
+          "sun",
+          "warm",
+          "bright",
+          "happy",
+          "summer"
+        ]
+      },
+      "common_all": [
+        "sun",
+        "bright"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🍆",
+      "jaccard": 0.438,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "eggplant",
+          "aubergine",
+          "purple",
+          "vegetable",
+          "innuendo"
+        ],
+        "gemini-flash-lite": [
+          "vegetable",
+          "food",
+          "purple",
+          "cooking",
+          "plant"
+        ],
+        "gpt-5": [
+          "eggplant",
+          "vegetable",
+          "purple",
+          "food",
+          "penis"
+        ],
+        "llama-3.3-70b": [
+          "eggplant",
+          "purple",
+          "vegetable",
+          "food",
+          "japanese"
+        ]
+      },
+      "common_all": [
+        "purple",
+        "vegetable"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "♻️",
+      "jaccard": 0.411,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "recycle",
+          "reuse",
+          "green",
+          "environment",
+          "sustainability"
+        ],
+        "gemini-flash-lite": [
+          "reuse",
+          "reduce",
+          "environment",
+          "circular",
+          "waste"
+        ],
+        "gpt-5": [
+          "recycle",
+          "reuse",
+          "green",
+          "sustainability",
+          "environment"
+        ],
+        "llama-3.3-70b": [
+          "recycle",
+          "green",
+          "earth",
+          "environment",
+          "conservation"
+        ]
+      },
+      "common_all": [
+        "environment"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🔬",
+      "jaccard": 0.411,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "microscope",
+          "science",
+          "biology",
+          "lab",
+          "research"
+        ],
+        "gemini-flash-lite": [
+          "science",
+          "magnify",
+          "small",
+          "view",
+          "research"
+        ],
+        "gpt-5": [
+          "microscope",
+          "science",
+          "lab",
+          "biology",
+          "research"
+        ],
+        "llama-3.3-70b": [
+          "science",
+          "lab",
+          "test",
+          "experiment",
+          "microscope"
+        ]
+      },
+      "common_all": [
+        "science"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🌹",
+      "jaccard": 0.411,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "rose",
+          "love",
+          "flower",
+          "red",
+          "romance"
+        ],
+        "gemini-flash-lite": [
+          "flower",
+          "love",
+          "red",
+          "beauty",
+          "romantic"
+        ],
+        "gpt-5": [
+          "rose",
+          "flower",
+          "love",
+          "red",
+          "romance"
+        ],
+        "llama-3.3-70b": [
+          "flower",
+          "rose",
+          "pink",
+          "garden",
+          "blossom"
+        ]
+      },
+      "common_all": [
+        "flower"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🧹",
+      "jaccard": 0.409,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "broom",
+          "sweep",
+          "clean",
+          "witch",
+          "cleaning"
+        ],
+        "gemini-flash-lite": [
+          "clean",
+          "sweep",
+          "dust",
+          "floor",
+          "house"
+        ],
+        "gpt-5": [
+          "broom",
+          "clean",
+          "sweep",
+          "tidy",
+          "witch"
+        ],
+        "llama-3.3-70b": [
+          "broom",
+          "sweep",
+          "clean",
+          "dust",
+          "mop"
+        ]
+      },
+      "common_all": [
+        "sweep",
+        "clean"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "💉",
+      "jaccard": 0.409,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "syringe",
+          "injection",
+          "vaccine",
+          "needle",
+          "shot"
+        ],
+        "gemini-flash-lite": [
+          "medicine",
+          "doctor",
+          "injection",
+          "shot",
+          "health"
+        ],
+        "gpt-5": [
+          "syringe",
+          "vaccine",
+          "injection",
+          "medicine",
+          "blood"
+        ],
+        "llama-3.3-70b": [
+          "vaccine",
+          "shot",
+          "medicine",
+          "doctor",
+          "injection"
+        ]
+      },
+      "common_all": [
+        "injection"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "😂",
+      "jaccard": 0.409,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "laugh",
+          "crying",
+          "funny",
+          "lol",
+          "tears"
+        ],
+        "gemini-flash-lite": [
+          "laugh",
+          "funny",
+          "happy",
+          "tears",
+          "joy"
+        ],
+        "gpt-5": [
+          "laugh",
+          "funny",
+          "crying",
+          "tears",
+          "joke"
+        ],
+        "llama-3.3-70b": [
+          "laugh",
+          "funny",
+          "humor",
+          "joke",
+          "comedy"
+        ]
+      },
+      "common_all": [
+        "laugh",
+        "funny"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🌺",
+      "jaccard": 0.409,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "hibiscus",
+          "flower",
+          "tropical",
+          "hawaii",
+          "pink"
+        ],
+        "gemini-flash-lite": [
+          "flower",
+          "tropical",
+          "red",
+          "plant",
+          "hawaii"
+        ],
+        "gpt-5": [
+          "hibiscus",
+          "flower",
+          "tropical",
+          "pink",
+          "summer"
+        ],
+        "llama-3.3-70b": [
+          "flower",
+          "hawaii",
+          "tropical",
+          "exotic",
+          "blossom"
+        ]
+      },
+      "common_all": [
+        "flower",
+        "tropical"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🏳️‍🌈",
+      "jaccard": 0.409,
+      "tier": "usable",
+      "models": {
+        "opus-4.6": [
+          "pride",
+          "rainbow",
+          "lgbt",
+          "flag",
+          "gay"
+        ],
+        "gemini-flash-lite": [
+          "pride",
+          "gay",
+          "lgbtq",
+          "rainbow",
+          "queer"
+        ],
+        "gpt-5": [
+          "pride",
+          "rainbow",
+          "queer",
+          "love",
+          "equality"
+        ],
+        "llama-3.3-70b": [
+          "pride",
+          "rainbow",
+          "lgbtq",
+          "gay",
+          "diversity"
+        ]
+      },
+      "common_all": [
+        "pride",
+        "rainbow"
+      ],
+      "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🪥",
+      "jaccard": 0.389,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "toothbrush",
+          "teeth",
+          "brush",
+          "hygiene",
+          "dental"
+        ],
+        "gemini-flash-lite": [
+          "teeth",
+          "clean",
+          "hygiene",
+          "dental",
+          "brush"
+        ],
+        "gpt-5": [
+          "toothbrush",
+          "teeth",
+          "dental",
+          "hygiene",
+          "brush"
+        ],
+        "llama-3.3-70b": [
+          "mushroom",
+          "fungi",
+          "forest",
+          "nature",
+          "growth"
+        ]
+      },
+      "common_all": [],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "recommended_with_mitigation",
+        "b_raw_mean": 3,
+        "b_raw_n": 20,
+        "b2_mean": 3.8,
+        "b2_n": 40,
+        "b2_ci": [
+          3.46,
+          4.15
+        ],
+        "note": "日常類 — raw hint 中性，mitigation 達顯著勝"
+      }
+    },
+    {
+      "emoji": "⛑️",
+      "jaccard": 0.389,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "helmet",
+          "rescue",
+          "safety",
+          "medical",
+          "emergency"
+        ],
+        "gemini-flash-lite": [
+          "safety",
+          "helmet",
+          "worker",
+          "protection",
+          "construction"
+        ],
+        "gpt-5": [
+          "rescue",
+          "helmet",
+          "emergency",
+          "safety",
+          "medic"
+        ],
+        "llama-3.3-70b": [
+          "helmet",
+          "safety",
+          "hardhat",
+          "construction",
+          "worker"
+        ]
+      },
+      "common_all": [
+        "helmet",
+        "safety"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🍑",
+      "jaccard": 0.386,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "peach",
+          "butt",
+          "fruit",
+          "bottom",
+          "booty"
+        ],
+        "gemini-flash-lite": [
+          "fruit",
+          "sweet",
+          "soft",
+          "juicy",
+          "summer"
+        ],
+        "gpt-5": [
+          "peach",
+          "butt",
+          "fruit",
+          "sweet",
+          "juicy"
+        ],
+        "llama-3.3-70b": [
+          "peach",
+          "fruit",
+          "sweet",
+          "juicy",
+          "ripe"
+        ]
+      },
+      "common_all": [
+        "fruit"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🐐",
+      "jaccard": 0.379,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "goat",
+          "greatest",
+          "legend",
+          "animal",
+          "farm"
+        ],
+        "gemini-flash-lite": [
+          "animal",
+          "farm",
+          "climb",
+          "beard",
+          "stubborn"
+        ],
+        "gpt-5": [
+          "goat",
+          "greatest",
+          "animal",
+          "farm",
+          "horns"
+        ],
+        "llama-3.3-70b": [
+          "goat",
+          "animal",
+          "horn",
+          "farm",
+          "livestock"
+        ]
+      },
+      "common_all": [
+        "animal",
+        "farm"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "💣",
+      "jaccard": 0.379,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "bomb",
+          "explosion",
+          "dynamite",
+          "blast",
+          "explosive"
+        ],
+        "gemini-flash-lite": [
+          "explosion",
+          "danger",
+          "war",
+          "blast",
+          "weapon"
+        ],
+        "gpt-5": [
+          "bomb",
+          "explosion",
+          "danger",
+          "blast",
+          "war"
+        ],
+        "llama-3.3-70b": [
+          "explosion",
+          "bomb",
+          "danger",
+          "destruction",
+          "chaos"
+        ]
+      },
+      "common_all": [
+        "explosion"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🐉",
+      "jaccard": 0.379,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "dragon",
+          "mythical",
+          "chinese",
+          "fire",
+          "legend"
+        ],
+        "gemini-flash-lite": [
+          "myth",
+          "fantasy",
+          "fire",
+          "chinese",
+          "beast"
+        ],
+        "gpt-5": [
+          "dragon",
+          "fantasy",
+          "fire",
+          "mythical",
+          "power"
+        ],
+        "llama-3.3-70b": [
+          "dragon",
+          "chinese",
+          "myth",
+          "legend",
+          "fire"
+        ]
+      },
+      "common_all": [
+        "fire"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🤖",
+      "jaccard": 0.379,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "robot",
+          "ai",
+          "machine",
+          "bot",
+          "android"
+        ],
+        "gemini-flash-lite": [
+          "machine",
+          "ai",
+          "future",
+          "tech",
+          "android"
+        ],
+        "gpt-5": [
+          "robot",
+          "ai",
+          "machine",
+          "technology",
+          "bot"
+        ],
+        "llama-3.3-70b": [
+          "robot",
+          "android",
+          "machine",
+          "metal",
+          "artificial"
+        ]
+      },
+      "common_all": [
+        "machine"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🦷",
+      "jaccard": 0.372,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "tooth",
+          "dentist",
+          "teeth",
+          "dental",
+          "smile"
+        ],
+        "gemini-flash-lite": [
+          "dental",
+          "bite",
+          "smile",
+          "enamel",
+          "incisor"
+        ],
+        "gpt-5": [
+          "tooth",
+          "teeth",
+          "dentist",
+          "dental",
+          "molar"
+        ],
+        "llama-3.3-70b": [
+          "tooth",
+          "dentist",
+          "smile",
+          "teeth",
+          "fang"
+        ]
+      },
+      "common_all": [],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🏳️‍⚧️",
+      "jaccard": 0.369,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "transgender",
+          "pride",
+          "trans",
+          "flag",
+          "lgbt"
+        ],
+        "gemini-flash-lite": [
+          "transgender",
+          "pride",
+          "identity",
+          "gender",
+          "human"
+        ],
+        "gpt-5": [
+          "transgender",
+          "pride",
+          "identity",
+          "rights",
+          "community"
+        ],
+        "llama-3.3-70b": [
+          "pride",
+          "transgender",
+          "lgbtq",
+          "flag",
+          "identity"
+        ]
+      },
+      "common_all": [
+        "transgender",
+        "pride"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "💧",
+      "jaccard": 0.369,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "water",
+          "drop",
+          "droplet",
+          "sweat",
+          "rain"
+        ],
+        "gemini-flash-lite": [
+          "water",
+          "wet",
+          "drop",
+          "liquid",
+          "tear"
+        ],
+        "gpt-5": [
+          "water",
+          "drop",
+          "rain",
+          "liquid",
+          "blue"
+        ],
+        "llama-3.3-70b": [
+          "water",
+          "drop",
+          "liquid",
+          "ocean",
+          "wave"
+        ]
+      },
+      "common_all": [
+        "water",
+        "drop"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "💀",
+      "jaccard": 0.369,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "skull",
+          "death",
+          "dead",
+          "bones",
+          "dying"
+        ],
+        "gemini-flash-lite": [
+          "death",
+          "danger",
+          "dead",
+          "bones",
+          "halloween"
+        ],
+        "gpt-5": [
+          "skull",
+          "death",
+          "dead",
+          "spooky",
+          "skeleton"
+        ],
+        "llama-3.3-70b": [
+          "death",
+          "skull",
+          "bones",
+          "grave",
+          "skeleton"
+        ]
+      },
+      "common_all": [
+        "death"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "☀️",
+      "jaccard": 0.369,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "sun",
+          "sunny",
+          "bright",
+          "day",
+          "warm"
+        ],
+        "gemini-flash-lite": [
+          "day",
+          "hot",
+          "bright",
+          "summer",
+          "weather"
+        ],
+        "gpt-5": [
+          "sun",
+          "sunny",
+          "summer",
+          "bright",
+          "daylight"
+        ],
+        "llama-3.3-70b": [
+          "sun",
+          "warm",
+          "bright",
+          "hot",
+          "summer"
+        ]
+      },
+      "common_all": [
+        "bright"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🌙",
+      "jaccard": 0.365,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "moon",
+          "night",
+          "crescent",
+          "sleep",
+          "sky"
+        ],
+        "gemini-flash-lite": [
+          "night",
+          "sky",
+          "dark",
+          "sleep",
+          "evening"
+        ],
+        "gpt-5": [
+          "moon",
+          "night",
+          "sleep",
+          "crescent",
+          "sky"
+        ],
+        "llama-3.3-70b": [
+          "space",
+          "stars",
+          "galaxy",
+          "night",
+          "universe"
+        ]
+      },
+      "common_all": [
+        "night"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "📐",
+      "jaccard": 0.356,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "ruler",
+          "triangle",
+          "geometry",
+          "math",
+          "measure"
+        ],
+        "gemini-flash-lite": [
+          "geometry",
+          "shape",
+          "measure",
+          "draft",
+          "angle"
+        ],
+        "gpt-5": [
+          "ruler",
+          "geometry",
+          "math",
+          "angle",
+          "measure"
+        ],
+        "llama-3.3-70b": [
+          "ruler",
+          "triangle",
+          "geometry",
+          "measuring",
+          "calculator"
+        ]
+      },
+      "common_all": [
+        "geometry"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🎱",
+      "jaccard": 0.356,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "pool",
+          "billiards",
+          "eight",
+          "ball",
+          "game"
+        ],
+        "gemini-flash-lite": [
+          "billiards",
+          "pool",
+          "game",
+          "cue",
+          "ball"
+        ],
+        "gpt-5": [
+          "pool",
+          "eight",
+          "black",
+          "magic",
+          "game"
+        ],
+        "llama-3.3-70b": [
+          "pool",
+          "billiards",
+          "balls",
+          "table",
+          "cue"
+        ]
+      },
+      "common_all": [
+        "pool"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🐙",
+      "jaccard": 0.356,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "octopus",
+          "tentacles",
+          "sea",
+          "ocean",
+          "animal"
+        ],
+        "gemini-flash-lite": [
+          "sea",
+          "tentacles",
+          "ink",
+          "eight",
+          "ocean"
+        ],
+        "gpt-5": [
+          "octopus",
+          "tentacles",
+          "ocean",
+          "sea",
+          "smart"
+        ],
+        "llama-3.3-70b": [
+          "octopus",
+          "squid",
+          "tentacle",
+          "sea",
+          "creature"
+        ]
+      },
+      "common_all": [
+        "sea"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🧢",
+      "jaccard": 0.333,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "cap",
+          "hat",
+          "lying",
+          "baseball",
+          "cap"
+        ],
+        "gemini-flash-lite": [
+          "hat",
+          "cap",
+          "headwear",
+          "sports",
+          "casual"
+        ],
+        "gpt-5": [
+          "cap",
+          "hat",
+          "lie",
+          "blue",
+          "fashion"
+        ],
+        "llama-3.3-70b": [
+          "hat",
+          "cap",
+          "baseball",
+          "sport",
+          "fashion"
+        ]
+      },
+      "common_all": [
+        "cap",
+        "hat"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "💃",
+      "jaccard": 0.323,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "dancer",
+          "dancing",
+          "salsa",
+          "woman",
+          "party"
+        ],
+        "gemini-flash-lite": [
+          "dance",
+          "spain",
+          "flamenco",
+          "music",
+          "party"
+        ],
+        "gpt-5": [
+          "dance",
+          "salsa",
+          "woman",
+          "party",
+          "flamenco"
+        ],
+        "llama-3.3-70b": [
+          "dance",
+          "woman",
+          "latin",
+          "salsa",
+          "dancer"
+        ]
+      },
+      "common_all": [],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🧲",
+      "jaccard": 0.314,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "magnet",
+          "magnetic",
+          "attraction",
+          "iron",
+          "pull"
+        ],
+        "gemini-flash-lite": [
+          "attract",
+          "pole",
+          "metal",
+          "force",
+          "north"
+        ],
+        "gpt-5": [
+          "magnet",
+          "attraction",
+          "metal",
+          "magnetic",
+          "pull"
+        ],
+        "llama-3.3-70b": [
+          "magnet",
+          "iron",
+          "metal",
+          "attraction",
+          "force"
+        ]
+      },
+      "common_all": [],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🗿",
+      "jaccard": 0.31,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "moai",
+          "statue",
+          "stone",
+          "easter",
+          "face"
+        ],
+        "gemini-flash-lite": [
+          "stone",
+          "island",
+          "face",
+          "easter",
+          "monument"
+        ],
+        "gpt-5": [
+          "statue",
+          "stone",
+          "face",
+          "ancient",
+          "meme"
+        ],
+        "llama-3.3-70b": [
+          "rock",
+          "stone",
+          "monument",
+          "statue",
+          "boulder"
+        ]
+      },
+      "common_all": [
+        "stone"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "😈",
+      "jaccard": 0.31,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "devil",
+          "evil",
+          "smirk",
+          "horns",
+          "mischief"
+        ],
+        "gemini-flash-lite": [
+          "devil",
+          "evil",
+          "mischief",
+          "bad",
+          "demon"
+        ],
+        "gpt-5": [
+          "devil",
+          "evil",
+          "mischievous",
+          "purple",
+          "naughty"
+        ],
+        "llama-3.3-70b": [
+          "devil",
+          "evil",
+          "demon",
+          "satan",
+          "hell"
+        ]
+      },
+      "common_all": [
+        "devil",
+        "evil"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🤝",
+      "jaccard": 0.31,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "handshake",
+          "deal",
+          "agreement",
+          "partnership",
+          "hands"
+        ],
+        "gemini-flash-lite": [
+          "agreement",
+          "deal",
+          "trust",
+          "partnership",
+          "meeting"
+        ],
+        "gpt-5": [
+          "handshake",
+          "agreement",
+          "deal",
+          "partnership",
+          "greeting"
+        ],
+        "llama-3.3-70b": [
+          "partnership",
+          "friendship",
+          "unity",
+          "cooperation",
+          "teamwork"
+        ]
+      },
+      "common_all": [
+        "partnership"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "💸",
+      "jaccard": 0.31,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "money",
+          "cash",
+          "fly",
+          "spending",
+          "dollar"
+        ],
+        "gemini-flash-lite": [
+          "money",
+          "rich",
+          "flying",
+          "cash",
+          "wealth"
+        ],
+        "gpt-5": [
+          "money",
+          "cash",
+          "spend",
+          "wealth",
+          "bills"
+        ],
+        "llama-3.3-70b": [
+          "money",
+          "cash",
+          "bank",
+          "rich",
+          "salary"
+        ]
+      },
+      "common_all": [
+        "money",
+        "cash"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🥺",
+      "jaccard": 0.306,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "begging",
+          "pleading",
+          "cute",
+          "sad",
+          "puppy"
+        ],
+        "gemini-flash-lite": [
+          "sad",
+          "cute",
+          "please",
+          "beg",
+          "cry"
+        ],
+        "gpt-5": [
+          "pleading",
+          "sad",
+          "cute",
+          "begging",
+          "puppy"
+        ],
+        "llama-3.3-70b": [
+          "sad",
+          "crying",
+          "tears",
+          "upset",
+          "sorrow"
+        ]
+      },
+      "common_all": [
+        "sad"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🤡",
+      "jaccard": 0.303,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "clown",
+          "circus",
+          "joke",
+          "fool",
+          "makeup"
+        ],
+        "gemini-flash-lite": [
+          "circus",
+          "funny",
+          "scary",
+          "smile",
+          "party"
+        ],
+        "gpt-5": [
+          "clown",
+          "circus",
+          "funny",
+          "silly",
+          "joke"
+        ],
+        "llama-3.3-70b": [
+          "clown",
+          "silly",
+          "funny",
+          "joke",
+          "ridiculous"
+        ]
+      },
+      "common_all": [],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "☣️",
+      "jaccard": 0.296,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "biohazard",
+          "danger",
+          "toxic",
+          "virus",
+          "warning"
+        ],
+        "gemini-flash-lite": [
+          "virus",
+          "disease",
+          "toxic",
+          "hazard",
+          "pandemic"
+        ],
+        "gpt-5": [
+          "biohazard",
+          "danger",
+          "toxic",
+          "contamination",
+          "warning"
+        ],
+        "llama-3.3-70b": [
+          "radioactive",
+          "toxic",
+          "hazard",
+          "warning",
+          "poison"
+        ]
+      },
+      "common_all": [
+        "toxic"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🦅",
+      "jaccard": 0.296,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "eagle",
+          "bird",
+          "america",
+          "fly",
+          "freedom"
+        ],
+        "gemini-flash-lite": [
+          "bird",
+          "flight",
+          "power",
+          "america",
+          "majestic"
+        ],
+        "gpt-5": [
+          "eagle",
+          "freedom",
+          "bird",
+          "america",
+          "sky"
+        ],
+        "llama-3.3-70b": [
+          "eagle",
+          "bird",
+          "wings",
+          "feathers",
+          "talons"
+        ]
+      },
+      "common_all": [
+        "bird"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🥖",
+      "jaccard": 0.294,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "bread",
+          "baguette",
+          "french",
+          "bakery",
+          "food"
+        ],
+        "gemini-flash-lite": [
+          "bread",
+          "french",
+          "food",
+          "bakery",
+          "long"
+        ],
+        "gpt-5": [
+          "bread",
+          "baguette",
+          "bakery",
+          "french",
+          "loaf"
+        ],
+        "llama-3.3-70b": [
+          "popcorn",
+          "movie",
+          "cinema",
+          "snack",
+          "kernel"
+        ]
+      },
+      "common_all": [],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🐍",
+      "jaccard": 0.286,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "snake",
+          "serpent",
+          "reptile",
+          "slither",
+          "python"
+        ],
+        "gemini-flash-lite": [
+          "reptile",
+          "hiss",
+          "slither",
+          "danger",
+          "viper"
+        ],
+        "gpt-5": [
+          "snake",
+          "reptile",
+          "sly",
+          "venom",
+          "serpent"
+        ],
+        "llama-3.3-70b": [
+          "snake",
+          "reptile",
+          "venom",
+          "danger",
+          "animal"
+        ]
+      },
+      "common_all": [
+        "reptile"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🙏",
+      "jaccard": 0.286,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "pray",
+          "thanks",
+          "please",
+          "hands",
+          "prayer"
+        ],
+        "gemini-flash-lite": [
+          "pray",
+          "please",
+          "thank",
+          "hope",
+          "worship"
+        ],
+        "gpt-5": [
+          "prayer",
+          "thanks",
+          "please",
+          "hope",
+          "gratitude"
+        ],
+        "llama-3.3-70b": [
+          "prayer",
+          "thanks",
+          "respect",
+          "gratitude",
+          "worship"
+        ]
+      },
+      "common_all": [],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "👀",
+      "jaccard": 0.286,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "eyes",
+          "looking",
+          "watching",
+          "staring",
+          "see"
+        ],
+        "gemini-flash-lite": [
+          "look",
+          "see",
+          "watch",
+          "stare",
+          "observe"
+        ],
+        "gpt-5": [
+          "eyes",
+          "look",
+          "watching",
+          "see",
+          "notice"
+        ],
+        "llama-3.3-70b": [
+          "eyes",
+          "watch",
+          "see",
+          "stare",
+          "gaze"
+        ]
+      },
+      "common_all": [
+        "see"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🔒",
+      "jaccard": 0.286,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "lock",
+          "secure",
+          "locked",
+          "padlock",
+          "privacy"
+        ],
+        "gemini-flash-lite": [
+          "security",
+          "safe",
+          "secure",
+          "closed",
+          "private"
+        ],
+        "gpt-5": [
+          "lock",
+          "secure",
+          "private",
+          "closed",
+          "safety"
+        ],
+        "llama-3.3-70b": [
+          "lock",
+          "secure",
+          "private",
+          "secret",
+          "password"
+        ]
+      },
+      "common_all": [
+        "secure"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🧬",
+      "jaccard": 0.284,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "dna",
+          "genetics",
+          "biology",
+          "science",
+          "gene"
+        ],
+        "gemini-flash-lite": [
+          "genetics",
+          "helix",
+          "life",
+          "code",
+          "heredity"
+        ],
+        "gpt-5": [
+          "dna",
+          "genetics",
+          "biology",
+          "genes",
+          "helix"
+        ],
+        "llama-3.3-70b": [
+          "dna",
+          "gene",
+          "cell",
+          "biology",
+          "science"
+        ]
+      },
+      "common_all": [],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🗽",
+      "jaccard": 0.261,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "liberty",
+          "statue",
+          "newyork",
+          "america",
+          "freedom"
+        ],
+        "gemini-flash-lite": [
+          "america",
+          "new york",
+          "freedom",
+          "symbol",
+          "landmark"
+        ],
+        "gpt-5": [
+          "statue",
+          "liberty",
+          "freedom",
+          "america",
+          "landmark"
+        ],
+        "llama-3.3-70b": [
+          "new",
+          "york",
+          "city",
+          "skyscraper",
+          "liberty"
+        ]
+      },
+      "common_all": [],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🦄",
+      "jaccard": 0.257,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "unicorn",
+          "magical",
+          "rainbow",
+          "mythical",
+          "horn"
+        ],
+        "gemini-flash-lite": [
+          "myth",
+          "fantasy",
+          "horse",
+          "magic",
+          "horn"
+        ],
+        "gpt-5": [
+          "unicorn",
+          "magic",
+          "fantasy",
+          "rainbow",
+          "rare"
+        ],
+        "llama-3.3-70b": [
+          "mythical",
+          "dragon",
+          "fantasy",
+          "magic",
+          "unicorn"
+        ]
+      },
+      "common_all": [],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🙏🏿",
+      "jaccard": 0.257,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "pray",
+          "thanks",
+          "please",
+          "prayer",
+          "hands"
+        ],
+        "gemini-flash-lite": [
+          "pray",
+          "please",
+          "thank",
+          "hope",
+          "worship"
+        ],
+        "gpt-5": [
+          "prayer",
+          "thanks",
+          "please",
+          "hope",
+          "gratitude"
+        ],
+        "llama-3.3-70b": [
+          "prayer",
+          "hands",
+          "respect",
+          "gratitude",
+          "worship"
+        ]
+      },
+      "common_all": [],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🌈",
+      "jaccard": 0.245,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "rainbow",
+          "pride",
+          "colors",
+          "lgbt",
+          "sky"
+        ],
+        "gemini-flash-lite": [
+          "color",
+          "sky",
+          "rain",
+          "hope",
+          "spectrum"
+        ],
+        "gpt-5": [
+          "rainbow",
+          "pride",
+          "colorful",
+          "sky",
+          "hope"
+        ],
+        "llama-3.3-70b": [
+          "rainbow",
+          "colors",
+          "pride",
+          "happy",
+          "beauty"
+        ]
+      },
+      "common_all": [],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🛐",
+      "jaccard": 0.243,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "worship",
+          "pray",
+          "religion",
+          "prayer",
+          "faith"
+        ],
+        "gemini-flash-lite": [
+          "worship",
+          "pray",
+          "religion",
+          "yoga",
+          "bow"
+        ],
+        "gpt-5": [
+          "worship",
+          "prayer",
+          "religion",
+          "faith",
+          "shrine"
+        ],
+        "llama-3.3-70b": [
+          "temple",
+          "japan",
+          "shrine",
+          "buddhist",
+          "zen"
+        ]
+      },
+      "common_all": [],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "💯",
+      "jaccard": 0.233,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "hundred",
+          "perfect",
+          "score",
+          "full",
+          "keepitreal"
+        ],
+        "gemini-flash-lite": [
+          "perfect",
+          "score",
+          "win",
+          "success",
+          "best"
+        ],
+        "gpt-5": [
+          "hundred",
+          "perfect",
+          "score",
+          "real",
+          "agree"
+        ],
+        "llama-3.3-70b": [
+          "perfect",
+          "best",
+          "great",
+          "awesome",
+          "excellent"
+        ]
+      },
+      "common_all": [
+        "perfect"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "⭐",
+      "jaccard": 0.231,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "star",
+          "favorite",
+          "shine",
+          "bright",
+          "rating"
+        ],
+        "gemini-flash-lite": [
+          "sky",
+          "space",
+          "bright",
+          "wish",
+          "celebrity"
+        ],
+        "gpt-5": [
+          "star",
+          "favorite",
+          "shine",
+          "rating",
+          "night"
+        ],
+        "llama-3.3-70b": [
+          "star",
+          "famous",
+          "celebrity",
+          "shine",
+          "sparkle"
+        ]
+      },
+      "common_all": [],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🕉️",
+      "jaccard": 0.227,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "om",
+          "hindu",
+          "hinduism",
+          "religion",
+          "spiritual"
+        ],
+        "gemini-flash-lite": [
+          "hinduism",
+          "mantra",
+          "spiritual",
+          "peace",
+          "yoga"
+        ],
+        "gpt-5": [
+          "om",
+          "hinduism",
+          "spirituality",
+          "meditation",
+          "sacred"
+        ],
+        "llama-3.3-70b": [
+          "om",
+          "yoga",
+          "meditation",
+          "hindu",
+          "mantra"
+        ]
+      },
+      "common_all": [],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🧯",
+      "jaccard": 0.224,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "fire",
+          "extinguisher",
+          "safety",
+          "emergency",
+          "flame"
+        ],
+        "gemini-flash-lite": [
+          "fire",
+          "safety",
+          "extinguish",
+          "rescue",
+          "chemical"
+        ],
+        "gpt-5": [
+          "fire",
+          "extinguisher",
+          "safety",
+          "emergency",
+          "rescue"
+        ],
+        "llama-3.3-70b": [
+          "broom",
+          "sweep",
+          "clean",
+          "dust",
+          "mop"
+        ]
+      },
+      "common_all": [],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "👯",
+      "jaccard": 0.21,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "dancers",
+          "bunny",
+          "twins",
+          "party",
+          "girls"
+        ],
+        "gemini-flash-lite": [
+          "dance",
+          "party",
+          "girls",
+          "fun",
+          "performance"
+        ],
+        "gpt-5": [
+          "friends",
+          "twins",
+          "dance",
+          "party",
+          "bunny"
+        ],
+        "llama-3.3-70b": [
+          "friends",
+          "girls",
+          "women",
+          "sisters",
+          "buddies"
+        ]
+      },
+      "common_all": [],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🫠",
+      "jaccard": 0.204,
+      "tier": "ambiguous",
+      "models": {
+        "opus-4.6": [
+          "melting",
+          "melt",
+          "hot",
+          "tired",
+          "dying"
+        ],
+        "gemini-flash-lite": [
+          "melting",
+          "hot",
+          "sun",
+          "distress",
+          "heat"
+        ],
+        "gpt-5": [
+          "melting",
+          "awkward",
+          "embarrassed",
+          "overwhelmed",
+          "hot"
+        ],
+        "llama-3.3-70b": [
+          "melt",
+          "melting",
+          "ice",
+          "cold",
+          "frost"
+        ]
+      },
+      "common_all": [
+        "melting"
+      ],
+      "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🪒",
+      "jaccard": 0.194,
+      "tier": "vague",
+      "models": {
+        "opus-4.6": [
+          "razor",
+          "shave",
+          "blade",
+          "shaving",
+          "barber"
+        ],
+        "gemini-flash-lite": [
+          "shave",
+          "blade",
+          "sharp",
+          "cut",
+          "hair"
+        ],
+        "gpt-5": [
+          "razor",
+          "shave",
+          "blade",
+          "grooming",
+          "barber"
+        ],
+        "llama-3.3-70b": [
+          "hammer",
+          "tool",
+          "carpentry",
+          "wood",
+          "mallet"
+        ]
+      },
+      "common_all": [],
+      "advisory": "幾乎沒有共識，等同噪訊 — 絕對不要用它傳遞精確意義。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🚭",
+      "jaccard": 0.192,
+      "tier": "vague",
+      "models": {
+        "opus-4.6": [
+          "nosmoking",
+          "smoking",
+          "ban",
+          "cigarette",
+          "prohibited"
+        ],
+        "gemini-flash-lite": [
+          "smoke",
+          "free",
+          "forbidden",
+          "health",
+          "cigarettes"
+        ],
+        "gpt-5": [
+          "smoking",
+          "ban",
+          "prohibited",
+          "warning",
+          "health"
+        ],
+        "llama-3.3-70b": [
+          "prohibited",
+          "forbidden",
+          "smoking",
+          "banned",
+          "restricted"
+        ]
+      },
+      "common_all": [],
+      "advisory": "幾乎沒有共識，等同噪訊 — 絕對不要用它傳遞精確意義。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🪜",
+      "jaccard": 0.185,
+      "tier": "vague",
+      "models": {
+        "opus-4.6": [
+          "ladder",
+          "climb",
+          "steps",
+          "rungs",
+          "height"
+        ],
+        "gemini-flash-lite": [
+          "climb",
+          "step",
+          "height",
+          "reach",
+          "upstairs"
+        ],
+        "gpt-5": [
+          "ladder",
+          "climb",
+          "step",
+          "height",
+          "rung"
+        ],
+        "llama-3.3-70b": [
+          "hammer",
+          "tool",
+          "carpentry",
+          "wood",
+          "mallet"
+        ]
+      },
+      "common_all": [],
+      "advisory": "幾乎沒有共識，等同噪訊 — 絕對不要用它傳遞精確意義。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    },
+    {
+      "emoji": "🧿",
+      "jaccard": 0.132,
+      "tier": "vague",
+      "models": {
+        "opus-4.6": [
+          "evileye",
+          "protection",
+          "amulet",
+          "blue",
+          "luck"
+        ],
+        "gemini-flash-lite": [
+          "evil eye",
+          "protection",
+          "turkish",
+          "amulet",
+          "ward"
+        ],
+        "gpt-5": [
+          "protection",
+          "eye",
+          "blue",
+          "evil",
+          "luck"
+        ],
+        "llama-3.3-70b": [
+          "broom",
+          "sweep",
+          "clean",
+          "dust",
+          "mess"
+        ]
+      },
+      "common_all": [],
+      "advisory": "幾乎沒有共識，等同噪訊 — 絕對不要用它傳遞精確意義。",
+      "prompt_hint": {
+        "safety": "untested",
+        "b_raw_mean": null,
+        "b_raw_n": 0,
+        "b2_mean": null,
+        "b2_n": 0,
+        "b2_ci": null,
+        "note": "尚未進行 prompt hint 實驗"
+      }
+    }
+  ]
+}

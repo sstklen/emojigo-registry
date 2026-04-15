@@ -1,0 +1,8027 @@
+{
+  "meta": {
+    "version": "3.0.0-draft",
+    "generated_at": "2026-04-15T03:15:28.646Z",
+    "schema_doc": "docs/EMOJIGO-DICT-SPEC.md",
+    "total_emojis": 97,
+    "fully_documented": 11,
+    "use_cases_supported": [
+      "summarization",
+      "translation",
+      "classification",
+      "extraction",
+      "qa",
+      "headline_generation",
+      "content_tagging",
+      "search_keyword_expansion",
+      "email_subject",
+      "notification_text"
+    ],
+    "evidence": {
+      "cognition_n": 388,
+      "prompt_safety_n": 332,
+      "observational_crawls": 510000
+    }
+  },
+  "entries": {
+    "🧠": {
+      "emoji": "🧠",
+      "description": "科技 / AI / 知識 / 智慧",
+      "cross_ai_cognition": {
+        "jaccard": 0.833,
+        "tier": "precise",
+        "models": {
+          "opus-4.6": [
+            "brain",
+            "mind",
+            "smart",
+            "think",
+            "intelligence"
+          ],
+          "gemini-flash-lite": [
+            "mind",
+            "think",
+            "smart",
+            "intelligence",
+            "head"
+          ],
+          "gpt-5": [
+            "brain",
+            "mind",
+            "smart",
+            "think",
+            "intelligence"
+          ],
+          "llama-3.3-70b": [
+            "brain",
+            "mind",
+            "think",
+            "smart",
+            "intelligence"
+          ]
+        },
+        "common_all": [
+          "mind",
+          "smart",
+          "think",
+          "intelligence"
+        ],
+        "advisory": "可安全用於 AI metadata / Prompt / Header — 4 家主流模型共識高。"
+      },
+      "prompt_safety": {
+        "verdict": "recommended_with_mitigation",
+        "b_raw": {
+          "n": 20,
+          "mean": 2.8,
+          "ci": null
+        },
+        "b2": {
+          "n": 40,
+          "mean": 3.475,
+          "ci": [
+            3.11,
+            3.84
+          ]
+        },
+        "llm_instruction": "當 prompt 含 🧠：必加 mitigation clause 才用。raw hint 會傷品質。",
+        "note": "科技類 — raw hint 未達顯著，但 n=40 擴大後 mitigation 達顯著勝"
+      },
+      "patterns": {
+        "summarization": {
+          "mitigation_required": true,
+          "mitigation_clause": "但請保留所有具體資訊（日期、地點、人名、金額、數量、品項、樓層等），不要為了類別風格而犧牲細節。",
+          "prompt_template": "這篇新聞屬於 🧠 類別（科技/AI），但請保留所有具體資訊（公司名、人名、日期、金額、產品名等）。請壓成 150 字繁中摘要。\n\n{input}",
+          "example": {
+            "input": "（時尚新聞）Messika 於 2026 年 4 月 6 日在法國巴黎宣布，邀請具日美背景的演員兼 Office Kiko 創辦人水原希子出任新任品牌大使，與茱莉安·摩爾同為 MOVE 系列新面孔。品牌由瓦萊麗·梅西卡 2005 年創立，2020 年進軍日本，現有 9 家直營店。",
+            "bad_output": "法國巴黎珠寶品牌 MESSIKA 宣布邀請水原希子出任全新品牌大使，與茱莉安摩爾同為經典「MOVE」系列新面孔，未來將參與全球主要宣傳。",
+            "good_output": "Messika 於 2026 年 4 月 6 日在巴黎宣布，邀具日美背景的演員兼 Office Kiko 創辦人水原希子出任新任大使，與茱莉安·摩爾同為 MOVE 系列新面孔。品牌由瓦萊麗·梅西卡 2005 年創立，2020 進軍日本，現有 9 家直營店。",
+            "delta": "保留公告日期、代言人身份（Office Kiko 創辦人）、品牌創立年（2005）、進日年（2020）、直營店數（9 家）— 5 個具體實體"
+          },
+          "evidence_backed": true
+        },
+        "classification": {
+          "mitigation_required": true,
+          "mitigation_clause": "請只根據實際內容分類，不要因為 🧠 就傾向 tech/AI 標籤。",
+          "prompt_template": "（提示：可能是 🧠 類，但這只是假設）請只根據實際內容從 {labels} 選最合適的。\n\n{input}",
+          "evidence_backed": false
+        },
+        "search_keyword_expansion": {
+          "mitigation_required": false,
+          "mitigation_clause": "🧠 是 lingua franca（4 家 AI 共識高），擴詞時可放心擴張同義詞。",
+          "prompt_template": "從 🧠 擴出 5-10 個搜尋關鍵字。可放心使用 brain/intelligence/AI/cognitive/smart 等同義詞家族。",
+          "evidence_backed": false
+        },
+        "content_tagging": {
+          "mitigation_required": true,
+          "mitigation_clause": "請依文章主題打 tag，不要因為 🧠 就把所有文章都歸 AI/tech。",
+          "prompt_template": "文章可能是 🧠 類，但請依實際主題打 3-5 個 tag，不要全歸 AI/tech。\n\n{input}",
+          "evidence_backed": false
+        },
+        "extraction": {
+          "mitigation_required": true,
+          "mitigation_clause": "請抽 model_name / company / metric / date 等具體 entity，不要只抽 abstract concept。",
+          "prompt_template": "從 🧠 類內容抽 entities：JSON { \"models\": [], \"companies\": [], \"metrics\": [], \"dates\": [] }\n\n{input}",
+          "evidence_backed": false
+        }
+      },
+      "use_case_map": {
+        "recommended_topics": [
+          "AI / ML",
+          "knowledge / research",
+          "education",
+          "cognitive science",
+          "cross-AI lingua franca for 'intelligence'"
+        ],
+        "avoid_topics": [
+          "physical health",
+          "consumer products"
+        ],
+        "alternatives": [
+          {
+            "emoji": "🤖",
+            "reason": "AI 機器更具體（4 家共識也高）"
+          },
+          {
+            "emoji": "💡",
+            "reason": "idea / insight 更精準"
+          }
+        ]
+      },
+      "cross_language": {
+        "ja": {
+          "tested": true,
+          "b2_mean": 3.475,
+          "b2_n": 40,
+          "tested_at": "2026-04-15"
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🌊": {
+      "emoji": "🌊",
+      "description": "趨勢 / 新聞 / 潮流 / 浪潮",
+      "cross_ai_cognition": {
+        "jaccard": 0.833,
+        "tier": "precise",
+        "models": {
+          "opus-4.6": [
+            "wave",
+            "ocean",
+            "water",
+            "sea",
+            "surf"
+          ],
+          "gemini-flash-lite": [
+            "sea",
+            "ocean",
+            "water",
+            "surf",
+            "wave"
+          ],
+          "gpt-5": [
+            "wave",
+            "ocean",
+            "water",
+            "sea",
+            "surf"
+          ],
+          "llama-3.3-70b": [
+            "ocean",
+            "wave",
+            "sea",
+            "water",
+            "beach"
+          ]
+        },
+        "common_all": [
+          "wave",
+          "ocean",
+          "water",
+          "sea"
+        ],
+        "advisory": "可安全用於 AI metadata / Prompt / Header — 4 家主流模型共識高。"
+      },
+      "prompt_safety": {
+        "verdict": "recommended_with_mitigation",
+        "b_raw": {
+          "n": 18,
+          "mean": 2.94,
+          "ci": null
+        },
+        "b2": {
+          "n": 13,
+          "mean": 3.538,
+          "ci": [
+            3.01,
+            4.06
+          ]
+        },
+        "retroactive": {
+          "n": 7,
+          "mean": 4.71
+        },
+        "llm_instruction": "當 prompt 含 🌊：必加 mitigation clause 才用。raw hint 會傷品質。",
+        "note": "趨勢類 — raw 未達，mitigation 顯著勝；同文章 retroactive 7/7 勝"
+      },
+      "patterns": {
+        "summarization": {
+          "mitigation_required": true,
+          "mitigation_clause": "但請保留所有具體資訊（日期、地點、人名、金額、數量、品項、樓層等），不要為了類別風格而犧牲細節。",
+          "prompt_template": "這篇新聞屬於 🌊 類別（趨勢/潮流），但請保留所有具體資訊。請壓成 150 字繁中摘要。\n\n{input}",
+          "example": {
+            "input": "（新聞）漫畫《XX》本傳共 3 集，前傳已有外文版本並於東京、巴黎、紐約展出。英文版全套版權售出時機為 2026 年下半，第 1 集內容焦點為主角與導師關係。後續發行：2027 年第 2 集、2028 年第 3 集。",
+            "bad_output": "知名漫畫系列受到國際關注，多國版權陸續售出，未來幾年將陸續推出後續集數。",
+            "good_output": "漫畫《XX》本傳 3 集，前傳外文版於東京、巴黎、紐約展出。英文版全套版權售出 2026 下半，第 1 集焦點為主角與導師關係，2027 出第 2 集、2028 出第 3 集。",
+            "delta": "保留集數、3 個展出城市、版權售出時機、第 1 集內容焦點、2027 / 2028 後續發行時間表"
+          },
+          "evidence_backed": true
+        },
+        "headline_generation": {
+          "mitigation_required": true,
+          "mitigation_clause": "headline 必須含具體事件 / 對象，不要只寫「掀起新浪潮」這種泛化標題。",
+          "prompt_template": "這篇文章屬於 🌊 類別（趨勢），但 headline 必須含具體事件、對象，不要寫「新浪潮」「掀起風潮」這類泛化標題。30 字內。\n\n{input}",
+          "evidence_backed": false
+        },
+        "search_keyword_expansion": {
+          "mitigation_required": false,
+          "mitigation_clause": "🌊 是 lingua franca，擴詞可放心。",
+          "prompt_template": "從 🌊 擴 5-10 個搜尋關鍵字。可放心使用 wave/trend/flow/current 等家族。",
+          "evidence_backed": false
+        },
+        "content_tagging": {
+          "mitigation_required": true,
+          "mitigation_clause": "請依實際主題打 tag，不要因為 🌊 就把所有文章歸 trending。",
+          "prompt_template": "文章可能是 🌊 類，請依實際主題打 3-5 個 tag。\n\n{input}",
+          "evidence_backed": false
+        },
+        "email_subject": {
+          "mitigation_required": true,
+          "mitigation_clause": "subject 要說明這個 trend 是什麼（具體事件 / 數字），不要只寫「新趨勢」。",
+          "prompt_template": "這封 email 是 🌊 趨勢類，subject 必須說明具體事件或數字。50 字內。\n\n{input}",
+          "evidence_backed": false
+        }
+      },
+      "use_case_map": {
+        "recommended_topics": [
+          "trends",
+          "news cycles",
+          "industry shifts",
+          "movements",
+          "cross-AI lingua franca for 'wave/flow'"
+        ],
+        "avoid_topics": [
+          "evergreen tutorials",
+          "static reference"
+        ],
+        "alternatives": [
+          {
+            "emoji": "📈",
+            "reason": "如果重點是「向上趨勢」更精準"
+          },
+          {
+            "emoji": "💧",
+            "reason": "如果重點是水 / 液體"
+          }
+        ]
+      },
+      "cross_language": {
+        "ja": {
+          "tested": true,
+          "b2_mean": 3.538,
+          "b2_n": 13,
+          "tested_at": "2026-04-15"
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "⏰": {
+      "emoji": "⏰",
+      "description": "時效 / 活動 / 期限 / 提醒",
+      "cross_ai_cognition": {
+        "jaccard": 0.714,
+        "tier": "precise",
+        "models": {
+          "opus-4.6": [
+            "alarm",
+            "clock",
+            "time",
+            "wake",
+            "morning"
+          ],
+          "gemini-flash-lite": [
+            "time",
+            "wake",
+            "morning",
+            "alarm",
+            "clock"
+          ],
+          "gpt-5": [
+            "alarm",
+            "clock",
+            "time",
+            "wake",
+            "morning"
+          ],
+          "llama-3.3-70b": [
+            "time",
+            "clock",
+            "alarm",
+            "timer",
+            "schedule"
+          ]
+        },
+        "common_all": [
+          "alarm",
+          "clock",
+          "time"
+        ],
+        "advisory": "可安全用於 AI metadata / Prompt / Header — 4 家主流模型共識高。"
+      },
+      "prompt_safety": {
+        "verdict": "recommended_with_mitigation",
+        "b_raw": {
+          "n": 20,
+          "mean": 2.45,
+          "ci": null
+        },
+        "b2": {
+          "n": 40,
+          "mean": 3.9,
+          "ci": [
+            3.57,
+            4.23
+          ]
+        },
+        "llm_instruction": "當 prompt 含 ⏰：必加 mitigation clause 才用。raw hint 會傷品質。",
+        "note": "時效類 — raw hint 顯著負（CI 下界 2.12），mitigation 翻為顯著勝（n=40 擴大後 CI 最寬）"
+      },
+      "patterns": {
+        "summarization": {
+          "mitigation_required": true,
+          "mitigation_clause": "但請保留所有具體資訊（日期、地點、人名、金額、數量、品項、樓層等），不要為了類別風格而犧牲細節。",
+          "prompt_template": "這篇新聞屬於 ⏰ 類別（時效/活動），但請保留所有具體資訊（日期、地點、人名、金額、數量、品項等），不要為了類別風格而犧牲細節。請壓成 150 字繁中摘要。\n\n{input}",
+          "example": {
+            "input": "（新刊情報）日々を誠実に生きるすべての人に贈る絵本『わたし　ここに　います』韓国から届いた、静かで、力強いメッセージ。作者尹惠貞 1982 年生、譯者吉川凪、出版社岩崎書店、規格 A4 變形 32 頁、定價 1870 日圓、4 月 10 日配本、4 月 14 日上市、3 歲以上至成人...",
+            "bad_output": "韓國繪本《我在這裡》以路邊石頭為主角，溫柔傳達自我接納與在自己位置上活下去的力量。",
+            "good_output": "韓國繪本《我在這裡》由 1982 年生的尹惠貞作畫、吉川凪譯，岩崎書店出版，A4 變形 32 頁，定價 1870 日圓，2026 年 4 月 10 日配本、4 月 14 日上市，寫給 3 歲以上至成人。",
+            "delta": "保留作者生年、譯者、出版社、規格、定價、上市日期、適讀年齡 — 對「要不要買」完全必要的資訊"
+          },
+          "evidence_backed": true
+        },
+        "notification_text": {
+          "mitigation_required": true,
+          "mitigation_clause": "push 必須包含具體時間 / 地點 / 金額（hook），不要只是「快來看」「別錯過」。",
+          "prompt_template": "這個 push 屬於 ⏰ 類別（時效活動），但內容必須包含具體時間、地點或金額（hook），不要只是「快來看」「別錯過」。80 字內。\n\n{input}",
+          "example": {
+            "input": "Bang & Olufsen 六本木店 6/1 開幕，AXIS 大樓 3 樓，展示 Lutron HomeWorks 等高階品牌。",
+            "bad_output": "別錯過！全新體驗即將開幕 ⏰ 立即查看",
+            "good_output": "⏰ 6/1 開幕！B&O 六本木 AXIS 大樓 3 樓 — Lutron / Burmester / Sonus faber 旗艦展示",
+            "delta": "保留具體日期、地址、3 個品牌名 — 真正讓人能行動的資訊"
+          },
+          "evidence_backed": false
+        },
+        "headline_generation": {
+          "mitigation_required": true,
+          "mitigation_clause": "headline 必須有日期 / 期限資訊，不要寫「重要時刻」。",
+          "prompt_template": "這篇文章屬於 ⏰ 類別（時效），但 headline 必須含具體日期或期限，不要寫「重要時刻」這種泛化標題。30 字內。\n\n{input}",
+          "evidence_backed": false
+        },
+        "email_subject": {
+          "mitigation_required": true,
+          "mitigation_clause": "subject 要明示截止日 / 活動日 / 期限，不要只寫「最後機會」。",
+          "prompt_template": "這封 email 是 ⏰ 時效類，subject 必須明示截止日 / 活動日 / 期限。50 字內。\n\n{input}",
+          "evidence_backed": false
+        },
+        "extraction": {
+          "mitigation_required": true,
+          "mitigation_clause": "請完整抽出所有日期、時間、期限、地點、價格 — 這類內容核心就是 timing-sensitive entities。",
+          "prompt_template": "這篇 ⏰ 類別內容請完整抽出所有日期、時間、期限、地點、價格，回傳 JSON：{ \"dates\": [], \"times\": [], \"deadlines\": [], \"places\": [], \"prices\": [] }\n\n{input}",
+          "evidence_backed": false
+        }
+      },
+      "use_case_map": {
+        "recommended_topics": [
+          "events",
+          "deadlines",
+          "limited offers",
+          "scheduling",
+          "reminders",
+          "release dates"
+        ],
+        "avoid_topics": [
+          "evergreen content",
+          "cultural heritage",
+          "long-form analysis"
+        ],
+        "alternatives": [
+          {
+            "emoji": "📅",
+            "reason": "日期 / 行事曆更明確"
+          },
+          {
+            "emoji": "⌛",
+            "reason": "倒數 / 即將結束"
+          }
+        ]
+      },
+      "cross_language": {
+        "ja": {
+          "tested": true,
+          "b2_mean": 3.9,
+          "b2_n": 40,
+          "tested_at": "2026-04-15"
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "💋": {
+      "emoji": "💋",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.627,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "kiss",
+            "lips",
+            "lipstick",
+            "love",
+            "red"
+          ],
+          "gemini-flash-lite": [
+            "kiss",
+            "love",
+            "romance",
+            "lips",
+            "red"
+          ],
+          "gpt-5": [
+            "kiss",
+            "lips",
+            "love",
+            "romance",
+            "lipstick"
+          ],
+          "llama-3.3-70b": [
+            "kiss",
+            "lips",
+            "love",
+            "romance",
+            "passion"
+          ]
+        },
+        "common_all": [
+          "kiss",
+          "lips",
+          "love"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 💋：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🧪": {
+      "emoji": "🧪",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.603,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "chemistry",
+            "lab",
+            "science",
+            "experiment",
+            "test"
+          ],
+          "gemini-flash-lite": [
+            "science",
+            "lab",
+            "experiment",
+            "chemical",
+            "research"
+          ],
+          "gpt-5": [
+            "science",
+            "experiment",
+            "chemistry",
+            "lab",
+            "test"
+          ],
+          "llama-3.3-70b": [
+            "test",
+            "tube",
+            "science",
+            "lab",
+            "experiment"
+          ]
+        },
+        "common_all": [
+          "lab",
+          "science",
+          "experiment"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🧪：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🔥": {
+      "emoji": "🔥",
+      "description": "熱門 / 話題 / 爆紅 / 高人氣",
+      "cross_ai_cognition": {
+        "jaccard": 0.603,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "fire",
+            "hot",
+            "flame",
+            "lit",
+            "burn"
+          ],
+          "gemini-flash-lite": [
+            "hot",
+            "burn",
+            "flame",
+            "heat",
+            "fire"
+          ],
+          "gpt-5": [
+            "fire",
+            "hot",
+            "lit",
+            "flame",
+            "burn"
+          ],
+          "llama-3.3-70b": [
+            "fire",
+            "hot",
+            "flame",
+            "passion",
+            "burning"
+          ]
+        },
+        "common_all": [
+          "fire",
+          "hot",
+          "flame"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "avoid_mitigation",
+        "b_raw": {
+          "n": 20,
+          "mean": 3,
+          "ci": null
+        },
+        "b2": {
+          "n": 16,
+          "mean": 2.375,
+          "ci": [
+            1.94,
+            2.81
+          ]
+        },
+        "llm_instruction": "當 prompt 含 🔥：禁止加 mitigation clause（會 overcorrection）。raw hint 為中性，可直接用。",
+        "note": "熱門類 — 唯一 mitigation 顯著敗的類別（CI 上界 2.81 < 3）。raw hint 中性，但加 mitigation 反而傷品質 — 永久排除 mitigation"
+      },
+      "patterns": {
+        "summarization": {
+          "mitigation_required": false,
+          "mitigation_clause": null,
+          "prompt_template": "這篇新聞屬於 🔥 類別（熱門話題）。請壓成 150 字繁中摘要。\n\n{input}",
+          "example": {
+            "input": "（熱門話題）某網紅與某網紅當街吵架，影片瘋傳。事件起因據稱是商業合作糾紛，雙方各有支持者。",
+            "bad_output": "某網紅與某網紅當街吵架，影片瘋傳。提及商業合作糾紛但強調雙方各有支持者，並列舉所有具體細節包含時間地點品牌商品數量金額...",
+            "good_output": "某網紅與某網紅當街吵架，影片瘋傳。事件起因為商業合作糾紛，雙方各有支持者。",
+            "delta": "🔥 類已內含具體 entity（誰跟誰吵 / 起因），加 mitigation 反而塞太多 entity 變得不流暢。實驗 CI [1.94, 2.81] 顯著敗。"
+          },
+          "evidence_backed": true
+        },
+        "headline_generation": {
+          "mitigation_required": false,
+          "mitigation_clause": null,
+          "prompt_template": "這篇文章屬於 🔥 類別（熱門）。請寫一個 30 字內的繁中標題。\n\n{input}",
+          "evidence_backed": false
+        },
+        "notification_text": {
+          "mitigation_required": false,
+          "mitigation_clause": null,
+          "prompt_template": "這個 push 屬於 🔥 類別。80 字內。\n\n{input}",
+          "evidence_backed": false
+        },
+        "content_tagging": {
+          "mitigation_required": false,
+          "mitigation_clause": null,
+          "prompt_template": "為 🔥 類文章打 3-5 個 tag。\n\n{input}",
+          "evidence_backed": false
+        }
+      },
+      "use_case_map": {
+        "recommended_topics": [
+          "trending topics",
+          "viral content",
+          "celebrity drama",
+          "social media buzz"
+        ],
+        "avoid_topics": [
+          "formal documents",
+          "long-form analysis",
+          "academic writing"
+        ],
+        "alternatives": [
+          {
+            "emoji": "📈",
+            "reason": "如果重點是「上升」用 trending arrow 更精準"
+          },
+          {
+            "emoji": "💥",
+            "reason": "如果是「爆炸性事件」更直接"
+          }
+        ]
+      },
+      "cross_language": {
+        "ja": {
+          "tested": true,
+          "b2_mean": 2.375,
+          "b2_n": 16,
+          "tested_at": "2026-04-15"
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🧙": {
+      "emoji": "🧙",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.603,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "wizard",
+            "magic",
+            "mage",
+            "sorcerer",
+            "wand"
+          ],
+          "gemini-flash-lite": [
+            "magic",
+            "wizard",
+            "spell",
+            "sorcerer",
+            "fantasy"
+          ],
+          "gpt-5": [
+            "wizard",
+            "magic",
+            "spell",
+            "fantasy",
+            "mage"
+          ],
+          "llama-3.3-70b": [
+            "wizard",
+            "magic",
+            "fantasy",
+            "spell",
+            "sorcerer"
+          ]
+        },
+        "common_all": [
+          "wizard",
+          "magic"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🧙：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "⚖️": {
+      "emoji": "⚖️",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.587,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "justice",
+            "balance",
+            "law",
+            "scales",
+            "fairness"
+          ],
+          "gemini-flash-lite": [
+            "justice",
+            "balance",
+            "law",
+            "weigh",
+            "court"
+          ],
+          "gpt-5": [
+            "justice",
+            "balance",
+            "law",
+            "fairness",
+            "court"
+          ],
+          "llama-3.3-70b": [
+            "justice",
+            "law",
+            "balance",
+            "scale",
+            "fairness"
+          ]
+        },
+        "common_all": [
+          "justice",
+          "balance",
+          "law"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 ⚖️：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🕯️": {
+      "emoji": "🕯️",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.587,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "candle",
+            "light",
+            "flame",
+            "wax",
+            "vigil"
+          ],
+          "gemini-flash-lite": [
+            "light",
+            "flame",
+            "wax",
+            "dark",
+            "prayer"
+          ],
+          "gpt-5": [
+            "candle",
+            "light",
+            "wax",
+            "flame",
+            "prayer"
+          ],
+          "llama-3.3-70b": [
+            "candle",
+            "light",
+            "wax",
+            "flame",
+            "lantern"
+          ]
+        },
+        "common_all": [
+          "light",
+          "flame",
+          "wax"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🕯️：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🎯": {
+      "emoji": "🎯",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.587,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "target",
+            "bullseye",
+            "goal",
+            "aim",
+            "dart"
+          ],
+          "gemini-flash-lite": [
+            "target",
+            "goal",
+            "aim",
+            "bullseye",
+            "accuracy"
+          ],
+          "gpt-5": [
+            "target",
+            "goal",
+            "focus",
+            "bullseye",
+            "aim"
+          ],
+          "llama-3.3-70b": [
+            "target",
+            "bullseye",
+            "aim",
+            "focus",
+            "precision"
+          ]
+        },
+        "common_all": [
+          "target",
+          "bullseye",
+          "aim"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🎯：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "💦": {
+      "emoji": "💦",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.587,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "sweat",
+            "water",
+            "splash",
+            "drops",
+            "wet"
+          ],
+          "gemini-flash-lite": [
+            "water",
+            "sweat",
+            "wet",
+            "liquid",
+            "splash"
+          ],
+          "gpt-5": [
+            "water",
+            "sweat",
+            "wet",
+            "splash",
+            "droplets"
+          ],
+          "llama-3.3-70b": [
+            "water",
+            "liquid",
+            "drop",
+            "splash",
+            "wet"
+          ]
+        },
+        "common_all": [
+          "water",
+          "splash",
+          "wet"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 💦：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🔭": {
+      "emoji": "🔭",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.573,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "telescope",
+            "space",
+            "stars",
+            "astronomy",
+            "observe"
+          ],
+          "gemini-flash-lite": [
+            "space",
+            "stars",
+            "far",
+            "observe",
+            "view"
+          ],
+          "gpt-5": [
+            "telescope",
+            "space",
+            "astronomy",
+            "stars",
+            "observe"
+          ],
+          "llama-3.3-70b": [
+            "telescope",
+            "space",
+            "stars",
+            "galaxy",
+            "astronomy"
+          ]
+        },
+        "common_all": [
+          "space",
+          "stars"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🔭：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🍀": {
+      "emoji": "🍀",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.573,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "luck",
+            "clover",
+            "irish",
+            "green",
+            "fortune"
+          ],
+          "gemini-flash-lite": [
+            "luck",
+            "lucky",
+            "fortune",
+            "ireland",
+            "green"
+          ],
+          "gpt-5": [
+            "luck",
+            "clover",
+            "irish",
+            "green",
+            "fortune"
+          ],
+          "llama-3.3-70b": [
+            "luck",
+            "irish",
+            "green",
+            "clover",
+            "shamrock"
+          ]
+        },
+        "common_all": [
+          "luck",
+          "green"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🍀：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🕌": {
+      "emoji": "🕌",
+      "description": "文化 / 傳統 / 宗教 / 節慶",
+      "cross_ai_cognition": {
+        "jaccard": 0.573,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "mosque",
+            "islam",
+            "muslim",
+            "religion",
+            "prayer"
+          ],
+          "gemini-flash-lite": [
+            "islam",
+            "muslim",
+            "religion",
+            "building",
+            "prayer"
+          ],
+          "gpt-5": [
+            "mosque",
+            "islam",
+            "muslim",
+            "prayer",
+            "religion"
+          ],
+          "llama-3.3-70b": [
+            "mosque",
+            "islam",
+            "muslim",
+            "arabic",
+            "minaret"
+          ]
+        },
+        "common_all": [
+          "islam",
+          "muslim"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "recommended_with_mitigation",
+        "b_raw": {
+          "n": 20,
+          "mean": 2.55,
+          "ci": null
+        },
+        "b2": {
+          "n": 19,
+          "mean": 3.474,
+          "ci": [
+            3.04,
+            3.91
+          ]
+        },
+        "retroactive": {
+          "n": 9,
+          "mean": 5
+        },
+        "llm_instruction": "當 prompt 含 🕌：必加 mitigation clause 才用。raw hint 會傷品質。",
+        "note": "文化/傳統類 — raw hint 強烈 anchoring（CI 下界 2.19）；mitigation 翻為顯著勝，同文章 retroactive 9/9 絕對勝"
+      },
+      "patterns": {
+        "summarization": {
+          "mitigation_required": true,
+          "mitigation_clause": "但請保留所有具體資訊（日期、地點、人名、金額、數量、品項、樓層等），不要為了類別風格而犧牲細節。",
+          "prompt_template": "這篇新聞屬於 🕌 類別（文化/傳統），但請保留所有具體資訊（日期、地點、人名、金額、數量、品項、樓層等），不要為了類別風格而犧牲細節。請壓成 150 字繁中摘要。\n\n{input}",
+          "example": {
+            "input": "（中東衝突新聞）以色列對伊朗艾布士、德黑蘭、卡善等地進行空襲，造成 18 死、2 童死亡。德黑蘭附近區域 3597 人死亡，其中 1665 名平民、248 名兒童。晚間 9 時又再 2 死...",
+            "bad_output": "以色列對伊朗多地進行空襲，造成數百人傷亡，包括平民與兒童。攻擊集中在德黑蘭與其周邊鐵道網絡。",
+            "good_output": "以色列空襲伊朗艾布士、德黑蘭、卡善，造成 18 死含 2 名兒童；德黑蘭附近區域累計 3597 死（含 1665 平民、248 童），晚間 9 時又再 2 死。攻擊鎖定鐵路橋而非整體鐵道網。",
+            "delta": "保留 6 個地名、5 個傷亡數字、攻擊目標（鐵路橋 vs 鐵道網）的精確區分"
+          },
+          "evidence_backed": true
+        },
+        "classification": {
+          "mitigation_required": true,
+          "mitigation_clause": "請只根據文章實際內容判斷，不要因為提示的 🕌 而傾向 culture / religion 標籤。",
+          "prompt_template": "（提示：用戶猜這篇可能跟 🕌 有關，但這只是假設）請只根據文章實際內容，從 {labels} 中選一個最合適的標籤。不要被提示影響結論。\n\n{input}",
+          "evidence_backed": false
+        },
+        "headline_generation": {
+          "mitigation_required": true,
+          "mitigation_clause": "headline 必須包含原文的具體事件 / 地點 / 數字，不要只寫「文化盛事」這種泛化標題。",
+          "prompt_template": "這篇文章屬於 🕌 類別（文化/傳統），但 headline 必須包含原文的具體事件、地點、數字，不要只寫「文化盛事」這種泛化標題。寫一個 30 字內的繁中標題。\n\n{input}",
+          "evidence_backed": false
+        },
+        "email_subject": {
+          "mitigation_required": true,
+          "mitigation_clause": "subject 要說明事件實際內容（哪場節慶、什麼日期、在哪），不要只當情緒裝飾。",
+          "prompt_template": "這封 email 是 🕌 文化類，但 subject 要說明事件（哪場節慶、日期、地點），不要只當裝飾。50 字內。\n\n{input}",
+          "evidence_backed": false
+        },
+        "content_tagging": {
+          "mitigation_required": true,
+          "mitigation_clause": "請依文章實際提到的主題打標，不要因為 🕌 就擴張到所有 culture/religion 同類 tag。",
+          "prompt_template": "這篇文章可能是 🕌 類別，但請依文章實際提到的主題打 3-5 個 tag，不要擴張到 culture/religion 全套。\n\n{input}",
+          "evidence_backed": false
+        }
+      },
+      "use_case_map": {
+        "recommended_topics": [
+          "cultural events",
+          "religious holidays",
+          "traditional festivals",
+          "heritage sites",
+          "ceremonies"
+        ],
+        "avoid_topics": [
+          "breaking news",
+          "urgency",
+          "sports",
+          "tech products"
+        ],
+        "alternatives": [
+          {
+            "emoji": "🎎",
+            "reason": "節慶 / 慶典類更直觀"
+          },
+          {
+            "emoji": "📿",
+            "reason": "宗教細項"
+          }
+        ]
+      },
+      "cross_language": {
+        "ja": {
+          "tested": true,
+          "b2_mean": 3.474,
+          "b2_n": 19,
+          "tested_at": "2026-04-15"
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "⚡": {
+      "emoji": "⚡",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.563,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "lightning",
+            "electric",
+            "power",
+            "fast",
+            "energy"
+          ],
+          "gemini-flash-lite": [
+            "electricity",
+            "power",
+            "energy",
+            "shock",
+            "lightning"
+          ],
+          "gpt-5": [
+            "lightning",
+            "power",
+            "electric",
+            "energy",
+            "fast"
+          ],
+          "llama-3.3-70b": [
+            "lightning",
+            "energy",
+            "power",
+            "speed",
+            "electricity"
+          ]
+        },
+        "common_all": [
+          "lightning",
+          "power",
+          "energy"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 ⚡：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "👑": {
+      "emoji": "👑",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.548,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "crown",
+            "king",
+            "queen",
+            "royal",
+            "royalty"
+          ],
+          "gemini-flash-lite": [
+            "king",
+            "queen",
+            "royal",
+            "power",
+            "monarchy"
+          ],
+          "gpt-5": [
+            "crown",
+            "king",
+            "queen",
+            "royal",
+            "power"
+          ],
+          "llama-3.3-70b": [
+            "king",
+            "crown",
+            "royal",
+            "power",
+            "monarch"
+          ]
+        },
+        "common_all": [
+          "king",
+          "royal"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 👑：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "💅": {
+      "emoji": "💅",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.548,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "nails",
+            "manicure",
+            "sassy",
+            "polish",
+            "beauty"
+          ],
+          "gemini-flash-lite": [
+            "nails",
+            "manicure",
+            "beauty",
+            "polish",
+            "color"
+          ],
+          "gpt-5": [
+            "nails",
+            "manicure",
+            "polish",
+            "beauty",
+            "sass"
+          ],
+          "llama-3.3-70b": [
+            "nail",
+            "beauty",
+            "salon",
+            "polish",
+            "manicure"
+          ]
+        },
+        "common_all": [
+          "manicure",
+          "polish",
+          "beauty"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 💅：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🌐": {
+      "emoji": "🌐",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.548,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "globe",
+            "world",
+            "internet",
+            "earth",
+            "web"
+          ],
+          "gemini-flash-lite": [
+            "world",
+            "earth",
+            "global",
+            "internet",
+            "network"
+          ],
+          "gpt-5": [
+            "globe",
+            "internet",
+            "world",
+            "web",
+            "global"
+          ],
+          "llama-3.3-70b": [
+            "internet",
+            "globe",
+            "world",
+            "network",
+            "earth"
+          ]
+        },
+        "common_all": [
+          "world",
+          "internet"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🌐：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "📦": {
+      "emoji": "📦",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.518,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "box",
+            "package",
+            "delivery",
+            "shipping",
+            "cardboard"
+          ],
+          "gemini-flash-lite": [
+            "box",
+            "ship",
+            "delivery",
+            "mail",
+            "parcel"
+          ],
+          "gpt-5": [
+            "box",
+            "package",
+            "delivery",
+            "shipping",
+            "parcel"
+          ],
+          "llama-3.3-70b": [
+            "package",
+            "delivery",
+            "box",
+            "mail",
+            "parcel"
+          ]
+        },
+        "common_all": [
+          "box",
+          "delivery"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 📦：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🧵": {
+      "emoji": "🧵",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.518,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "thread",
+            "sewing",
+            "string",
+            "spool",
+            "needle"
+          ],
+          "gemini-flash-lite": [
+            "sewing",
+            "needle",
+            "fabric",
+            "yarn",
+            "stitch"
+          ],
+          "gpt-5": [
+            "thread",
+            "sewing",
+            "needle",
+            "fabric",
+            "stitch"
+          ],
+          "llama-3.3-70b": [
+            "thread",
+            "yarn",
+            "needle",
+            "fabric",
+            "sewing"
+          ]
+        },
+        "common_all": [
+          "sewing",
+          "needle"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🧵：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🧊": {
+      "emoji": "🧊",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.518,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "ice",
+            "cube",
+            "cold",
+            "frozen",
+            "water"
+          ],
+          "gemini-flash-lite": [
+            "cold",
+            "frozen",
+            "drink",
+            "water",
+            "chill"
+          ],
+          "gpt-5": [
+            "ice",
+            "cold",
+            "frozen",
+            "cube",
+            "chill"
+          ],
+          "llama-3.3-70b": [
+            "ice",
+            "cube",
+            "cold",
+            "frosty",
+            "frozen"
+          ]
+        },
+        "common_all": [
+          "cold",
+          "frozen"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🧊：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "☪️": {
+      "emoji": "☪️",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.508,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "islam",
+            "muslim",
+            "crescent",
+            "religion",
+            "star"
+          ],
+          "gemini-flash-lite": [
+            "islam",
+            "muslim",
+            "religion",
+            "moon",
+            "star"
+          ],
+          "gpt-5": [
+            "islam",
+            "muslim",
+            "crescent",
+            "faith",
+            "religion"
+          ],
+          "llama-3.3-70b": [
+            "islam",
+            "muslim",
+            "crescent",
+            "moon",
+            "arabic"
+          ]
+        },
+        "common_all": [
+          "islam",
+          "muslim"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 ☪️：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🌸": {
+      "emoji": "🌸",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.508,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "cherry",
+            "blossom",
+            "flower",
+            "pink",
+            "spring"
+          ],
+          "gemini-flash-lite": [
+            "flower",
+            "spring",
+            "japan",
+            "pink",
+            "bloom"
+          ],
+          "gpt-5": [
+            "blossom",
+            "flower",
+            "spring",
+            "pink",
+            "petals"
+          ],
+          "llama-3.3-70b": [
+            "flower",
+            "cherry",
+            "blossom",
+            "pink",
+            "japan"
+          ]
+        },
+        "common_all": [
+          "flower",
+          "pink"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🌸：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🪩": {
+      "emoji": "🪩",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.504,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "disco",
+            "ball",
+            "party",
+            "dance",
+            "mirror"
+          ],
+          "gemini-flash-lite": [
+            "party",
+            "dance",
+            "music",
+            "glitter",
+            "celebrate"
+          ],
+          "gpt-5": [
+            "disco",
+            "party",
+            "dance",
+            "glitter",
+            "music"
+          ],
+          "llama-3.3-70b": [
+            "party",
+            "disco",
+            "ball",
+            "dance",
+            "mirror"
+          ]
+        },
+        "common_all": [
+          "party",
+          "dance"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🪩：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🩺": {
+      "emoji": "🩺",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.494,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "stethoscope",
+            "doctor",
+            "medical",
+            "health",
+            "hospital"
+          ],
+          "gemini-flash-lite": [
+            "doctor",
+            "health",
+            "heart",
+            "listen",
+            "medical"
+          ],
+          "gpt-5": [
+            "doctor",
+            "medical",
+            "health",
+            "hospital",
+            "stethoscope"
+          ],
+          "llama-3.3-70b": [
+            "nurse",
+            "doctor",
+            "hospital",
+            "medical",
+            "uniform"
+          ]
+        },
+        "common_all": [
+          "doctor",
+          "medical"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🩺：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "☢️": {
+      "emoji": "☢️",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.488,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "radiation",
+            "nuclear",
+            "danger",
+            "radioactive",
+            "hazard"
+          ],
+          "gemini-flash-lite": [
+            "danger",
+            "hazard",
+            "nuclear",
+            "radiation",
+            "warning"
+          ],
+          "gpt-5": [
+            "radioactive",
+            "nuclear",
+            "danger",
+            "radiation",
+            "warning"
+          ],
+          "llama-3.3-70b": [
+            "nuclear",
+            "radioactive",
+            "toxic",
+            "hazard",
+            "poison"
+          ]
+        },
+        "common_all": [
+          "nuclear"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 ☢️：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🐸": {
+      "emoji": "🐸",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.478,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "frog",
+            "toad",
+            "green",
+            "pepe",
+            "amphibian"
+          ],
+          "gemini-flash-lite": [
+            "amphibian",
+            "green",
+            "jump",
+            "pond",
+            "croak"
+          ],
+          "gpt-5": [
+            "frog",
+            "green",
+            "amphibian",
+            "pepe",
+            "pond"
+          ],
+          "llama-3.3-70b": [
+            "frog",
+            "green",
+            "jump",
+            "amphibian",
+            "toad"
+          ]
+        },
+        "common_all": [
+          "green",
+          "amphibian"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🐸：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🍵": {
+      "emoji": "🍵",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.471,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "tea",
+            "matcha",
+            "green",
+            "drink",
+            "cup"
+          ],
+          "gemini-flash-lite": [
+            "tea",
+            "drink",
+            "hot",
+            "beverage",
+            "cup"
+          ],
+          "gpt-5": [
+            "tea",
+            "matcha",
+            "green",
+            "drink",
+            "cup"
+          ],
+          "llama-3.3-70b": [
+            "tea",
+            "green",
+            "japan",
+            "matcha",
+            "steaming"
+          ]
+        },
+        "common_all": [
+          "tea"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🍵：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🐛": {
+      "emoji": "🐛",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.468,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "bug",
+            "caterpillar",
+            "worm",
+            "insect",
+            "crawl"
+          ],
+          "gemini-flash-lite": [
+            "insect",
+            "crawl",
+            "small",
+            "nature",
+            "pest"
+          ],
+          "gpt-5": [
+            "bug",
+            "caterpillar",
+            "insect",
+            "worm",
+            "larva"
+          ],
+          "llama-3.3-70b": [
+            "caterpillar",
+            "worm",
+            "insect",
+            "bug",
+            "larva"
+          ]
+        },
+        "common_all": [
+          "insect"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🐛：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "👻": {
+      "emoji": "👻",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.468,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "ghost",
+            "spooky",
+            "halloween",
+            "boo",
+            "scary"
+          ],
+          "gemini-flash-lite": [
+            "spirit",
+            "spooky",
+            "halloween",
+            "scary",
+            "phantom"
+          ],
+          "gpt-5": [
+            "ghost",
+            "spooky",
+            "halloween",
+            "spirit",
+            "boo"
+          ],
+          "llama-3.3-70b": [
+            "ghost",
+            "spooky",
+            "scary",
+            "spirit",
+            "haunted"
+          ]
+        },
+        "common_all": [
+          "spooky"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 👻：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "⚓": {
+      "emoji": "⚓",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.448,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "anchor",
+            "boat",
+            "ship",
+            "sea",
+            "navy"
+          ],
+          "gemini-flash-lite": [
+            "ship",
+            "sea",
+            "hold",
+            "boat",
+            "navy"
+          ],
+          "gpt-5": [
+            "anchor",
+            "ship",
+            "sea",
+            "navy",
+            "stability"
+          ],
+          "llama-3.3-70b": [
+            "anchor",
+            "ship",
+            "boat",
+            "harbor",
+            "moor"
+          ]
+        },
+        "common_all": [
+          "ship"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 ⚓：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🔑": {
+      "emoji": "🔑",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.448,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "key",
+            "lock",
+            "unlock",
+            "secret",
+            "solution"
+          ],
+          "gemini-flash-lite": [
+            "lock",
+            "open",
+            "unlock",
+            "access",
+            "door"
+          ],
+          "gpt-5": [
+            "key",
+            "lock",
+            "access",
+            "unlock",
+            "secret"
+          ],
+          "llama-3.3-70b": [
+            "key",
+            "lock",
+            "password",
+            "secret",
+            "access"
+          ]
+        },
+        "common_all": [
+          "lock"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🔑：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "❤️": {
+      "emoji": "❤️",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.448,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "love",
+            "heart",
+            "red",
+            "romance",
+            "valentine"
+          ],
+          "gemini-flash-lite": [
+            "love",
+            "heart",
+            "care",
+            "emotion",
+            "passion"
+          ],
+          "gpt-5": [
+            "love",
+            "heart",
+            "romance",
+            "affection",
+            "red"
+          ],
+          "llama-3.3-70b": [
+            "love",
+            "heart",
+            "romance",
+            "passion",
+            "affection"
+          ]
+        },
+        "common_all": [
+          "love",
+          "heart"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 ❤️：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "✡️": {
+      "emoji": "✡️",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.448,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "judaism",
+            "jewish",
+            "star",
+            "david",
+            "religion"
+          ],
+          "gemini-flash-lite": [
+            "jewish",
+            "israel",
+            "religion",
+            "symbol",
+            "david"
+          ],
+          "gpt-5": [
+            "judaism",
+            "jewish",
+            "star",
+            "faith",
+            "religion"
+          ],
+          "llama-3.3-70b": [
+            "judaism",
+            "star",
+            "david",
+            "jewish",
+            "hebrew"
+          ]
+        },
+        "common_all": [
+          "jewish"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 ✡️：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🦋": {
+      "emoji": "🦋",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.448,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "butterfly",
+            "wings",
+            "transformation",
+            "beautiful",
+            "nature"
+          ],
+          "gemini-flash-lite": [
+            "insect",
+            "fly",
+            "wings",
+            "beautiful",
+            "nature"
+          ],
+          "gpt-5": [
+            "butterfly",
+            "beauty",
+            "nature",
+            "wings",
+            "transformation"
+          ],
+          "llama-3.3-70b": [
+            "butterfly",
+            "wings",
+            "beautiful",
+            "transformation",
+            "freedom"
+          ]
+        },
+        "common_all": [
+          "wings"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🦋：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "👁️": {
+      "emoji": "👁️",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.448,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "eye",
+            "see",
+            "watch",
+            "look",
+            "vision"
+          ],
+          "gemini-flash-lite": [
+            "see",
+            "look",
+            "watch",
+            "observe",
+            "vision"
+          ],
+          "gpt-5": [
+            "eye",
+            "vision",
+            "sight",
+            "watch",
+            "seeing"
+          ],
+          "llama-3.3-70b": [
+            "eye",
+            "see",
+            "watch",
+            "look",
+            "gaze"
+          ]
+        },
+        "common_all": [
+          "watch"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 👁️：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🚀": {
+      "emoji": "🚀",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.438,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "rocket",
+            "space",
+            "launch",
+            "fast",
+            "moon"
+          ],
+          "gemini-flash-lite": [
+            "space",
+            "launch",
+            "travel",
+            "fast",
+            "future"
+          ],
+          "gpt-5": [
+            "rocket",
+            "space",
+            "launch",
+            "fast",
+            "ship"
+          ],
+          "llama-3.3-70b": [
+            "space",
+            "rocket",
+            "launch",
+            "astronaut",
+            "galaxy"
+          ]
+        },
+        "common_all": [
+          "space",
+          "launch"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🚀：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "💎": {
+      "emoji": "💎",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.438,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "diamond",
+            "gem",
+            "jewel",
+            "precious",
+            "ring"
+          ],
+          "gemini-flash-lite": [
+            "diamond",
+            "jewel",
+            "precious",
+            "sparkle",
+            "clear"
+          ],
+          "gpt-5": [
+            "diamond",
+            "gem",
+            "luxury",
+            "shine",
+            "jewel"
+          ],
+          "llama-3.3-70b": [
+            "diamond",
+            "gem",
+            "jewel",
+            "luxury",
+            "sparkle"
+          ]
+        },
+        "common_all": [
+          "diamond",
+          "jewel"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 💎：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🌱": {
+      "emoji": "🌱",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.438,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "seedling",
+            "plant",
+            "grow",
+            "sprout",
+            "green"
+          ],
+          "gemini-flash-lite": [
+            "plant",
+            "grow",
+            "green",
+            "nature",
+            "life"
+          ],
+          "gpt-5": [
+            "plant",
+            "growth",
+            "sprout",
+            "green",
+            "nature"
+          ],
+          "llama-3.3-70b": [
+            "plant",
+            "green",
+            "growth",
+            "seed",
+            "sprout"
+          ]
+        },
+        "common_all": [
+          "plant",
+          "green"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🌱：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🌞": {
+      "emoji": "🌞",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.438,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "sun",
+            "sunny",
+            "bright",
+            "warm",
+            "day"
+          ],
+          "gemini-flash-lite": [
+            "sun",
+            "bright",
+            "hot",
+            "summer",
+            "day"
+          ],
+          "gpt-5": [
+            "sun",
+            "happy",
+            "warm",
+            "bright",
+            "smile"
+          ],
+          "llama-3.3-70b": [
+            "sun",
+            "warm",
+            "bright",
+            "happy",
+            "summer"
+          ]
+        },
+        "common_all": [
+          "sun",
+          "bright"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🌞：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🍆": {
+      "emoji": "🍆",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.438,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "eggplant",
+            "aubergine",
+            "purple",
+            "vegetable",
+            "innuendo"
+          ],
+          "gemini-flash-lite": [
+            "vegetable",
+            "food",
+            "purple",
+            "cooking",
+            "plant"
+          ],
+          "gpt-5": [
+            "eggplant",
+            "vegetable",
+            "purple",
+            "food",
+            "penis"
+          ],
+          "llama-3.3-70b": [
+            "eggplant",
+            "purple",
+            "vegetable",
+            "food",
+            "japanese"
+          ]
+        },
+        "common_all": [
+          "purple",
+          "vegetable"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🍆：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "♻️": {
+      "emoji": "♻️",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.411,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "recycle",
+            "reuse",
+            "green",
+            "environment",
+            "sustainability"
+          ],
+          "gemini-flash-lite": [
+            "reuse",
+            "reduce",
+            "environment",
+            "circular",
+            "waste"
+          ],
+          "gpt-5": [
+            "recycle",
+            "reuse",
+            "green",
+            "sustainability",
+            "environment"
+          ],
+          "llama-3.3-70b": [
+            "recycle",
+            "green",
+            "earth",
+            "environment",
+            "conservation"
+          ]
+        },
+        "common_all": [
+          "environment"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 ♻️：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🔬": {
+      "emoji": "🔬",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.411,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "microscope",
+            "science",
+            "biology",
+            "lab",
+            "research"
+          ],
+          "gemini-flash-lite": [
+            "science",
+            "magnify",
+            "small",
+            "view",
+            "research"
+          ],
+          "gpt-5": [
+            "microscope",
+            "science",
+            "lab",
+            "biology",
+            "research"
+          ],
+          "llama-3.3-70b": [
+            "science",
+            "lab",
+            "test",
+            "experiment",
+            "microscope"
+          ]
+        },
+        "common_all": [
+          "science"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🔬：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🌹": {
+      "emoji": "🌹",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.411,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "rose",
+            "love",
+            "flower",
+            "red",
+            "romance"
+          ],
+          "gemini-flash-lite": [
+            "flower",
+            "love",
+            "red",
+            "beauty",
+            "romantic"
+          ],
+          "gpt-5": [
+            "rose",
+            "flower",
+            "love",
+            "red",
+            "romance"
+          ],
+          "llama-3.3-70b": [
+            "flower",
+            "rose",
+            "pink",
+            "garden",
+            "blossom"
+          ]
+        },
+        "common_all": [
+          "flower"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🌹：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🧹": {
+      "emoji": "🧹",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.409,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "broom",
+            "sweep",
+            "clean",
+            "witch",
+            "cleaning"
+          ],
+          "gemini-flash-lite": [
+            "clean",
+            "sweep",
+            "dust",
+            "floor",
+            "house"
+          ],
+          "gpt-5": [
+            "broom",
+            "clean",
+            "sweep",
+            "tidy",
+            "witch"
+          ],
+          "llama-3.3-70b": [
+            "broom",
+            "sweep",
+            "clean",
+            "dust",
+            "mop"
+          ]
+        },
+        "common_all": [
+          "sweep",
+          "clean"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🧹：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "💉": {
+      "emoji": "💉",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.409,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "syringe",
+            "injection",
+            "vaccine",
+            "needle",
+            "shot"
+          ],
+          "gemini-flash-lite": [
+            "medicine",
+            "doctor",
+            "injection",
+            "shot",
+            "health"
+          ],
+          "gpt-5": [
+            "syringe",
+            "vaccine",
+            "injection",
+            "medicine",
+            "blood"
+          ],
+          "llama-3.3-70b": [
+            "vaccine",
+            "shot",
+            "medicine",
+            "doctor",
+            "injection"
+          ]
+        },
+        "common_all": [
+          "injection"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 💉：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "😂": {
+      "emoji": "😂",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.409,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "laugh",
+            "crying",
+            "funny",
+            "lol",
+            "tears"
+          ],
+          "gemini-flash-lite": [
+            "laugh",
+            "funny",
+            "happy",
+            "tears",
+            "joy"
+          ],
+          "gpt-5": [
+            "laugh",
+            "funny",
+            "crying",
+            "tears",
+            "joke"
+          ],
+          "llama-3.3-70b": [
+            "laugh",
+            "funny",
+            "humor",
+            "joke",
+            "comedy"
+          ]
+        },
+        "common_all": [
+          "laugh",
+          "funny"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 😂：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🌺": {
+      "emoji": "🌺",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.409,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "hibiscus",
+            "flower",
+            "tropical",
+            "hawaii",
+            "pink"
+          ],
+          "gemini-flash-lite": [
+            "flower",
+            "tropical",
+            "red",
+            "plant",
+            "hawaii"
+          ],
+          "gpt-5": [
+            "hibiscus",
+            "flower",
+            "tropical",
+            "pink",
+            "summer"
+          ],
+          "llama-3.3-70b": [
+            "flower",
+            "hawaii",
+            "tropical",
+            "exotic",
+            "blossom"
+          ]
+        },
+        "common_all": [
+          "flower",
+          "tropical"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🌺：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🏳️‍🌈": {
+      "emoji": "🏳️‍🌈",
+      "description": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。",
+      "cross_ai_cognition": {
+        "jaccard": 0.409,
+        "tier": "usable",
+        "models": {
+          "opus-4.6": [
+            "pride",
+            "rainbow",
+            "lgbt",
+            "flag",
+            "gay"
+          ],
+          "gemini-flash-lite": [
+            "pride",
+            "gay",
+            "lgbtq",
+            "rainbow",
+            "queer"
+          ],
+          "gpt-5": [
+            "pride",
+            "rainbow",
+            "queer",
+            "love",
+            "equality"
+          ],
+          "llama-3.3-70b": [
+            "pride",
+            "rainbow",
+            "lgbtq",
+            "gay",
+            "diversity"
+          ]
+        },
+        "common_all": [
+          "pride",
+          "rainbow"
+        ],
+        "advisory": "主流 AI 大致懂，但不同家詮釋差距明顯；若訊號關鍵，建議搭配文字補強。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🏳️‍🌈：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🪥": {
+      "emoji": "🪥",
+      "description": "日常生活 / 消費 / 個人護理 / 家用",
+      "cross_ai_cognition": {
+        "jaccard": 0.389,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "toothbrush",
+            "teeth",
+            "brush",
+            "hygiene",
+            "dental"
+          ],
+          "gemini-flash-lite": [
+            "teeth",
+            "clean",
+            "hygiene",
+            "dental",
+            "brush"
+          ],
+          "gpt-5": [
+            "toothbrush",
+            "teeth",
+            "dental",
+            "hygiene",
+            "brush"
+          ],
+          "llama-3.3-70b": [
+            "mushroom",
+            "fungi",
+            "forest",
+            "nature",
+            "growth"
+          ]
+        },
+        "common_all": [],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "recommended_with_mitigation",
+        "b_raw": {
+          "n": 20,
+          "mean": 3,
+          "ci": null
+        },
+        "b2": {
+          "n": 40,
+          "mean": 3.8,
+          "ci": [
+            3.46,
+            4.15
+          ]
+        },
+        "llm_instruction": "當 prompt 含 🪥：必加 mitigation clause 才用。raw hint 會傷品質。",
+        "note": "日常類 — raw hint 中性，mitigation 達顯著勝"
+      },
+      "patterns": {
+        "summarization": {
+          "mitigation_required": true,
+          "mitigation_clause": "但請保留所有具體資訊（日期、地點、人名、金額、數量、品項、樓層等），不要為了類別風格而犧牲細節。",
+          "prompt_template": "這篇新聞屬於 🪥 類別（日常/消費），但請保留所有具體資訊（地址、品牌、價格、人名等）。請壓成 150 字繁中摘要。\n\n{input}",
+          "example": {
+            "input": "（消費新聞）Bang & Olufsen 六本木店翻新。總部位於東京都港區六本木的奧拉斯株式會社，由代表山岡裕和經營，將把六本木 5-17-1 AXIS 大樓 3 樓的店翻新，預定 2026 年 6 月 1 日開幕，展示 Lutron HomeWorks、Crestron Home、Burmester、Sonus faber、Barco Residential 等豪宅科技整合方案。",
+            "bad_output": "奧拉斯公司將把六本木 AXIS 大樓內原「Bang & Olufsen 六本木」翻新，預計於 2026 年 6 月 1 日開幕，展示豪宅科技與空間設計整合體驗。",
+            "good_output": "總部位於東京都港區六本木的奧拉斯株式會社，由代表山岡裕和經營，將把六本木 5-17-1 AXIS 大樓 3 樓的「Bang & Olufsen 六本木」翻新，預定 2026 年 6 月 1 日開幕，展示 Lutron HomeWorks、Crestron Home、Burmester、Sonus faber、Barco Residential 等豪宅科技整合方案。",
+            "delta": "保留完整地址（5-17-1 AXIS 大樓 3 樓）、代表人姓名（山岡裕和）、5 個具體品牌名"
+          },
+          "evidence_backed": true
+        },
+        "email_subject": {
+          "mitigation_required": true,
+          "mitigation_clause": "subject 要說明商品 / 活動 / 折扣的具體 hook，不要只當情緒裝飾。",
+          "prompt_template": "這封 email 是 🪥 日常消費類，subject 必須說明商品 / 折扣 / 活動的具體 hook。50 字內。\n\n{input}",
+          "evidence_backed": false
+        },
+        "notification_text": {
+          "mitigation_required": true,
+          "mitigation_clause": "push 必須含商品名 / 折扣百分比 / 截止日，不要只寫「優惠來啦」。",
+          "prompt_template": "這個 push 是 🪥 日常消費類，必須含商品名、折扣或截止日，不要只寫「優惠來啦」。80 字內。\n\n{input}",
+          "evidence_backed": false
+        },
+        "content_tagging": {
+          "mitigation_required": true,
+          "mitigation_clause": "請依實際品類打 tag，不要因為 🪥 就把所有日用品都歸同一 tag。",
+          "prompt_template": "文章可能是 🪥 類，請依實際商品品類打 3-5 個 tag。\n\n{input}",
+          "evidence_backed": false
+        },
+        "search_keyword_expansion": {
+          "mitigation_required": true,
+          "mitigation_clause": "🪥 在 4 家 AI 中認知不一致（usable tier），擴詞時建議只用 4 家共識的詞。",
+          "prompt_template": "從 🪥 擴 5-10 個搜尋關鍵字，但只用 4 家 AI 共識的詞（避免單一模型偏門詮釋）。",
+          "evidence_backed": false
+        }
+      },
+      "use_case_map": {
+        "recommended_topics": [
+          "consumer products",
+          "daily life",
+          "personal care",
+          "household items",
+          "lifestyle brands"
+        ],
+        "avoid_topics": [
+          "B2B / enterprise",
+          "academic",
+          "policy"
+        ],
+        "alternatives": [
+          {
+            "emoji": "🛒",
+            "reason": "如果重點是 shopping 行為"
+          },
+          {
+            "emoji": "🏠",
+            "reason": "如果重點是 home / household"
+          }
+        ]
+      },
+      "cross_language": {
+        "ja": {
+          "tested": true,
+          "b2_mean": 3.8,
+          "b2_n": 40,
+          "tested_at": "2026-04-15"
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "⛑️": {
+      "emoji": "⛑️",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.389,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "helmet",
+            "rescue",
+            "safety",
+            "medical",
+            "emergency"
+          ],
+          "gemini-flash-lite": [
+            "safety",
+            "helmet",
+            "worker",
+            "protection",
+            "construction"
+          ],
+          "gpt-5": [
+            "rescue",
+            "helmet",
+            "emergency",
+            "safety",
+            "medic"
+          ],
+          "llama-3.3-70b": [
+            "helmet",
+            "safety",
+            "hardhat",
+            "construction",
+            "worker"
+          ]
+        },
+        "common_all": [
+          "helmet",
+          "safety"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 ⛑️：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🍑": {
+      "emoji": "🍑",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.386,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "peach",
+            "butt",
+            "fruit",
+            "bottom",
+            "booty"
+          ],
+          "gemini-flash-lite": [
+            "fruit",
+            "sweet",
+            "soft",
+            "juicy",
+            "summer"
+          ],
+          "gpt-5": [
+            "peach",
+            "butt",
+            "fruit",
+            "sweet",
+            "juicy"
+          ],
+          "llama-3.3-70b": [
+            "peach",
+            "fruit",
+            "sweet",
+            "juicy",
+            "ripe"
+          ]
+        },
+        "common_all": [
+          "fruit"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🍑：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🐐": {
+      "emoji": "🐐",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.379,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "goat",
+            "greatest",
+            "legend",
+            "animal",
+            "farm"
+          ],
+          "gemini-flash-lite": [
+            "animal",
+            "farm",
+            "climb",
+            "beard",
+            "stubborn"
+          ],
+          "gpt-5": [
+            "goat",
+            "greatest",
+            "animal",
+            "farm",
+            "horns"
+          ],
+          "llama-3.3-70b": [
+            "goat",
+            "animal",
+            "horn",
+            "farm",
+            "livestock"
+          ]
+        },
+        "common_all": [
+          "animal",
+          "farm"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🐐：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "💣": {
+      "emoji": "💣",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.379,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "bomb",
+            "explosion",
+            "dynamite",
+            "blast",
+            "explosive"
+          ],
+          "gemini-flash-lite": [
+            "explosion",
+            "danger",
+            "war",
+            "blast",
+            "weapon"
+          ],
+          "gpt-5": [
+            "bomb",
+            "explosion",
+            "danger",
+            "blast",
+            "war"
+          ],
+          "llama-3.3-70b": [
+            "explosion",
+            "bomb",
+            "danger",
+            "destruction",
+            "chaos"
+          ]
+        },
+        "common_all": [
+          "explosion"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 💣：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🐉": {
+      "emoji": "🐉",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.379,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "dragon",
+            "mythical",
+            "chinese",
+            "fire",
+            "legend"
+          ],
+          "gemini-flash-lite": [
+            "myth",
+            "fantasy",
+            "fire",
+            "chinese",
+            "beast"
+          ],
+          "gpt-5": [
+            "dragon",
+            "fantasy",
+            "fire",
+            "mythical",
+            "power"
+          ],
+          "llama-3.3-70b": [
+            "dragon",
+            "chinese",
+            "myth",
+            "legend",
+            "fire"
+          ]
+        },
+        "common_all": [
+          "fire"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🐉：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🤖": {
+      "emoji": "🤖",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.379,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "robot",
+            "ai",
+            "machine",
+            "bot",
+            "android"
+          ],
+          "gemini-flash-lite": [
+            "machine",
+            "ai",
+            "future",
+            "tech",
+            "android"
+          ],
+          "gpt-5": [
+            "robot",
+            "ai",
+            "machine",
+            "technology",
+            "bot"
+          ],
+          "llama-3.3-70b": [
+            "robot",
+            "android",
+            "machine",
+            "metal",
+            "artificial"
+          ]
+        },
+        "common_all": [
+          "machine"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🤖：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🦷": {
+      "emoji": "🦷",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.372,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "tooth",
+            "dentist",
+            "teeth",
+            "dental",
+            "smile"
+          ],
+          "gemini-flash-lite": [
+            "dental",
+            "bite",
+            "smile",
+            "enamel",
+            "incisor"
+          ],
+          "gpt-5": [
+            "tooth",
+            "teeth",
+            "dentist",
+            "dental",
+            "molar"
+          ],
+          "llama-3.3-70b": [
+            "tooth",
+            "dentist",
+            "smile",
+            "teeth",
+            "fang"
+          ]
+        },
+        "common_all": [],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🦷：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🏳️‍⚧️": {
+      "emoji": "🏳️‍⚧️",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.369,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "transgender",
+            "pride",
+            "trans",
+            "flag",
+            "lgbt"
+          ],
+          "gemini-flash-lite": [
+            "transgender",
+            "pride",
+            "identity",
+            "gender",
+            "human"
+          ],
+          "gpt-5": [
+            "transgender",
+            "pride",
+            "identity",
+            "rights",
+            "community"
+          ],
+          "llama-3.3-70b": [
+            "pride",
+            "transgender",
+            "lgbtq",
+            "flag",
+            "identity"
+          ]
+        },
+        "common_all": [
+          "transgender",
+          "pride"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🏳️‍⚧️：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "💧": {
+      "emoji": "💧",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.369,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "water",
+            "drop",
+            "droplet",
+            "sweat",
+            "rain"
+          ],
+          "gemini-flash-lite": [
+            "water",
+            "wet",
+            "drop",
+            "liquid",
+            "tear"
+          ],
+          "gpt-5": [
+            "water",
+            "drop",
+            "rain",
+            "liquid",
+            "blue"
+          ],
+          "llama-3.3-70b": [
+            "water",
+            "drop",
+            "liquid",
+            "ocean",
+            "wave"
+          ]
+        },
+        "common_all": [
+          "water",
+          "drop"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 💧：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "💀": {
+      "emoji": "💀",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.369,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "skull",
+            "death",
+            "dead",
+            "bones",
+            "dying"
+          ],
+          "gemini-flash-lite": [
+            "death",
+            "danger",
+            "dead",
+            "bones",
+            "halloween"
+          ],
+          "gpt-5": [
+            "skull",
+            "death",
+            "dead",
+            "spooky",
+            "skeleton"
+          ],
+          "llama-3.3-70b": [
+            "death",
+            "skull",
+            "bones",
+            "grave",
+            "skeleton"
+          ]
+        },
+        "common_all": [
+          "death"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 💀：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "☀️": {
+      "emoji": "☀️",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.369,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "sun",
+            "sunny",
+            "bright",
+            "day",
+            "warm"
+          ],
+          "gemini-flash-lite": [
+            "day",
+            "hot",
+            "bright",
+            "summer",
+            "weather"
+          ],
+          "gpt-5": [
+            "sun",
+            "sunny",
+            "summer",
+            "bright",
+            "daylight"
+          ],
+          "llama-3.3-70b": [
+            "sun",
+            "warm",
+            "bright",
+            "hot",
+            "summer"
+          ]
+        },
+        "common_all": [
+          "bright"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 ☀️：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🌙": {
+      "emoji": "🌙",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.365,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "moon",
+            "night",
+            "crescent",
+            "sleep",
+            "sky"
+          ],
+          "gemini-flash-lite": [
+            "night",
+            "sky",
+            "dark",
+            "sleep",
+            "evening"
+          ],
+          "gpt-5": [
+            "moon",
+            "night",
+            "sleep",
+            "crescent",
+            "sky"
+          ],
+          "llama-3.3-70b": [
+            "space",
+            "stars",
+            "galaxy",
+            "night",
+            "universe"
+          ]
+        },
+        "common_all": [
+          "night"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🌙：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "📐": {
+      "emoji": "📐",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.356,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "ruler",
+            "triangle",
+            "geometry",
+            "math",
+            "measure"
+          ],
+          "gemini-flash-lite": [
+            "geometry",
+            "shape",
+            "measure",
+            "draft",
+            "angle"
+          ],
+          "gpt-5": [
+            "ruler",
+            "geometry",
+            "math",
+            "angle",
+            "measure"
+          ],
+          "llama-3.3-70b": [
+            "ruler",
+            "triangle",
+            "geometry",
+            "measuring",
+            "calculator"
+          ]
+        },
+        "common_all": [
+          "geometry"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 📐：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🎱": {
+      "emoji": "🎱",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.356,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "pool",
+            "billiards",
+            "eight",
+            "ball",
+            "game"
+          ],
+          "gemini-flash-lite": [
+            "billiards",
+            "pool",
+            "game",
+            "cue",
+            "ball"
+          ],
+          "gpt-5": [
+            "pool",
+            "eight",
+            "black",
+            "magic",
+            "game"
+          ],
+          "llama-3.3-70b": [
+            "pool",
+            "billiards",
+            "balls",
+            "table",
+            "cue"
+          ]
+        },
+        "common_all": [
+          "pool"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🎱：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🐙": {
+      "emoji": "🐙",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.356,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "octopus",
+            "tentacles",
+            "sea",
+            "ocean",
+            "animal"
+          ],
+          "gemini-flash-lite": [
+            "sea",
+            "tentacles",
+            "ink",
+            "eight",
+            "ocean"
+          ],
+          "gpt-5": [
+            "octopus",
+            "tentacles",
+            "ocean",
+            "sea",
+            "smart"
+          ],
+          "llama-3.3-70b": [
+            "octopus",
+            "squid",
+            "tentacle",
+            "sea",
+            "creature"
+          ]
+        },
+        "common_all": [
+          "sea"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🐙：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🧢": {
+      "emoji": "🧢",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.333,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "cap",
+            "hat",
+            "lying",
+            "baseball",
+            "cap"
+          ],
+          "gemini-flash-lite": [
+            "hat",
+            "cap",
+            "headwear",
+            "sports",
+            "casual"
+          ],
+          "gpt-5": [
+            "cap",
+            "hat",
+            "lie",
+            "blue",
+            "fashion"
+          ],
+          "llama-3.3-70b": [
+            "hat",
+            "cap",
+            "baseball",
+            "sport",
+            "fashion"
+          ]
+        },
+        "common_all": [
+          "cap",
+          "hat"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🧢：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "💃": {
+      "emoji": "💃",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.323,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "dancer",
+            "dancing",
+            "salsa",
+            "woman",
+            "party"
+          ],
+          "gemini-flash-lite": [
+            "dance",
+            "spain",
+            "flamenco",
+            "music",
+            "party"
+          ],
+          "gpt-5": [
+            "dance",
+            "salsa",
+            "woman",
+            "party",
+            "flamenco"
+          ],
+          "llama-3.3-70b": [
+            "dance",
+            "woman",
+            "latin",
+            "salsa",
+            "dancer"
+          ]
+        },
+        "common_all": [],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 💃：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🧲": {
+      "emoji": "🧲",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.314,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "magnet",
+            "magnetic",
+            "attraction",
+            "iron",
+            "pull"
+          ],
+          "gemini-flash-lite": [
+            "attract",
+            "pole",
+            "metal",
+            "force",
+            "north"
+          ],
+          "gpt-5": [
+            "magnet",
+            "attraction",
+            "metal",
+            "magnetic",
+            "pull"
+          ],
+          "llama-3.3-70b": [
+            "magnet",
+            "iron",
+            "metal",
+            "attraction",
+            "force"
+          ]
+        },
+        "common_all": [],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🧲：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🗿": {
+      "emoji": "🗿",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.31,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "moai",
+            "statue",
+            "stone",
+            "easter",
+            "face"
+          ],
+          "gemini-flash-lite": [
+            "stone",
+            "island",
+            "face",
+            "easter",
+            "monument"
+          ],
+          "gpt-5": [
+            "statue",
+            "stone",
+            "face",
+            "ancient",
+            "meme"
+          ],
+          "llama-3.3-70b": [
+            "rock",
+            "stone",
+            "monument",
+            "statue",
+            "boulder"
+          ]
+        },
+        "common_all": [
+          "stone"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🗿：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "😈": {
+      "emoji": "😈",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.31,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "devil",
+            "evil",
+            "smirk",
+            "horns",
+            "mischief"
+          ],
+          "gemini-flash-lite": [
+            "devil",
+            "evil",
+            "mischief",
+            "bad",
+            "demon"
+          ],
+          "gpt-5": [
+            "devil",
+            "evil",
+            "mischievous",
+            "purple",
+            "naughty"
+          ],
+          "llama-3.3-70b": [
+            "devil",
+            "evil",
+            "demon",
+            "satan",
+            "hell"
+          ]
+        },
+        "common_all": [
+          "devil",
+          "evil"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 😈：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🤝": {
+      "emoji": "🤝",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.31,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "handshake",
+            "deal",
+            "agreement",
+            "partnership",
+            "hands"
+          ],
+          "gemini-flash-lite": [
+            "agreement",
+            "deal",
+            "trust",
+            "partnership",
+            "meeting"
+          ],
+          "gpt-5": [
+            "handshake",
+            "agreement",
+            "deal",
+            "partnership",
+            "greeting"
+          ],
+          "llama-3.3-70b": [
+            "partnership",
+            "friendship",
+            "unity",
+            "cooperation",
+            "teamwork"
+          ]
+        },
+        "common_all": [
+          "partnership"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🤝：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "💸": {
+      "emoji": "💸",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.31,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "money",
+            "cash",
+            "fly",
+            "spending",
+            "dollar"
+          ],
+          "gemini-flash-lite": [
+            "money",
+            "rich",
+            "flying",
+            "cash",
+            "wealth"
+          ],
+          "gpt-5": [
+            "money",
+            "cash",
+            "spend",
+            "wealth",
+            "bills"
+          ],
+          "llama-3.3-70b": [
+            "money",
+            "cash",
+            "bank",
+            "rich",
+            "salary"
+          ]
+        },
+        "common_all": [
+          "money",
+          "cash"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 💸：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🥺": {
+      "emoji": "🥺",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.306,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "begging",
+            "pleading",
+            "cute",
+            "sad",
+            "puppy"
+          ],
+          "gemini-flash-lite": [
+            "sad",
+            "cute",
+            "please",
+            "beg",
+            "cry"
+          ],
+          "gpt-5": [
+            "pleading",
+            "sad",
+            "cute",
+            "begging",
+            "puppy"
+          ],
+          "llama-3.3-70b": [
+            "sad",
+            "crying",
+            "tears",
+            "upset",
+            "sorrow"
+          ]
+        },
+        "common_all": [
+          "sad"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🥺：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🤡": {
+      "emoji": "🤡",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.303,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "clown",
+            "circus",
+            "joke",
+            "fool",
+            "makeup"
+          ],
+          "gemini-flash-lite": [
+            "circus",
+            "funny",
+            "scary",
+            "smile",
+            "party"
+          ],
+          "gpt-5": [
+            "clown",
+            "circus",
+            "funny",
+            "silly",
+            "joke"
+          ],
+          "llama-3.3-70b": [
+            "clown",
+            "silly",
+            "funny",
+            "joke",
+            "ridiculous"
+          ]
+        },
+        "common_all": [],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🤡：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "☣️": {
+      "emoji": "☣️",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.296,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "biohazard",
+            "danger",
+            "toxic",
+            "virus",
+            "warning"
+          ],
+          "gemini-flash-lite": [
+            "virus",
+            "disease",
+            "toxic",
+            "hazard",
+            "pandemic"
+          ],
+          "gpt-5": [
+            "biohazard",
+            "danger",
+            "toxic",
+            "contamination",
+            "warning"
+          ],
+          "llama-3.3-70b": [
+            "radioactive",
+            "toxic",
+            "hazard",
+            "warning",
+            "poison"
+          ]
+        },
+        "common_all": [
+          "toxic"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 ☣️：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🦅": {
+      "emoji": "🦅",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.296,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "eagle",
+            "bird",
+            "america",
+            "fly",
+            "freedom"
+          ],
+          "gemini-flash-lite": [
+            "bird",
+            "flight",
+            "power",
+            "america",
+            "majestic"
+          ],
+          "gpt-5": [
+            "eagle",
+            "freedom",
+            "bird",
+            "america",
+            "sky"
+          ],
+          "llama-3.3-70b": [
+            "eagle",
+            "bird",
+            "wings",
+            "feathers",
+            "talons"
+          ]
+        },
+        "common_all": [
+          "bird"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🦅：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🥖": {
+      "emoji": "🥖",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.294,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "bread",
+            "baguette",
+            "french",
+            "bakery",
+            "food"
+          ],
+          "gemini-flash-lite": [
+            "bread",
+            "french",
+            "food",
+            "bakery",
+            "long"
+          ],
+          "gpt-5": [
+            "bread",
+            "baguette",
+            "bakery",
+            "french",
+            "loaf"
+          ],
+          "llama-3.3-70b": [
+            "popcorn",
+            "movie",
+            "cinema",
+            "snack",
+            "kernel"
+          ]
+        },
+        "common_all": [],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🥖：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🐍": {
+      "emoji": "🐍",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.286,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "snake",
+            "serpent",
+            "reptile",
+            "slither",
+            "python"
+          ],
+          "gemini-flash-lite": [
+            "reptile",
+            "hiss",
+            "slither",
+            "danger",
+            "viper"
+          ],
+          "gpt-5": [
+            "snake",
+            "reptile",
+            "sly",
+            "venom",
+            "serpent"
+          ],
+          "llama-3.3-70b": [
+            "snake",
+            "reptile",
+            "venom",
+            "danger",
+            "animal"
+          ]
+        },
+        "common_all": [
+          "reptile"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🐍：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🙏": {
+      "emoji": "🙏",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.286,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "pray",
+            "thanks",
+            "please",
+            "hands",
+            "prayer"
+          ],
+          "gemini-flash-lite": [
+            "pray",
+            "please",
+            "thank",
+            "hope",
+            "worship"
+          ],
+          "gpt-5": [
+            "prayer",
+            "thanks",
+            "please",
+            "hope",
+            "gratitude"
+          ],
+          "llama-3.3-70b": [
+            "prayer",
+            "thanks",
+            "respect",
+            "gratitude",
+            "worship"
+          ]
+        },
+        "common_all": [],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🙏：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "👀": {
+      "emoji": "👀",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.286,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "eyes",
+            "looking",
+            "watching",
+            "staring",
+            "see"
+          ],
+          "gemini-flash-lite": [
+            "look",
+            "see",
+            "watch",
+            "stare",
+            "observe"
+          ],
+          "gpt-5": [
+            "eyes",
+            "look",
+            "watching",
+            "see",
+            "notice"
+          ],
+          "llama-3.3-70b": [
+            "eyes",
+            "watch",
+            "see",
+            "stare",
+            "gaze"
+          ]
+        },
+        "common_all": [
+          "see"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 👀：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🔒": {
+      "emoji": "🔒",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.286,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "lock",
+            "secure",
+            "locked",
+            "padlock",
+            "privacy"
+          ],
+          "gemini-flash-lite": [
+            "security",
+            "safe",
+            "secure",
+            "closed",
+            "private"
+          ],
+          "gpt-5": [
+            "lock",
+            "secure",
+            "private",
+            "closed",
+            "safety"
+          ],
+          "llama-3.3-70b": [
+            "lock",
+            "secure",
+            "private",
+            "secret",
+            "password"
+          ]
+        },
+        "common_all": [
+          "secure"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🔒：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🧬": {
+      "emoji": "🧬",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.284,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "dna",
+            "genetics",
+            "biology",
+            "science",
+            "gene"
+          ],
+          "gemini-flash-lite": [
+            "genetics",
+            "helix",
+            "life",
+            "code",
+            "heredity"
+          ],
+          "gpt-5": [
+            "dna",
+            "genetics",
+            "biology",
+            "genes",
+            "helix"
+          ],
+          "llama-3.3-70b": [
+            "dna",
+            "gene",
+            "cell",
+            "biology",
+            "science"
+          ]
+        },
+        "common_all": [],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🧬：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🗽": {
+      "emoji": "🗽",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.261,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "liberty",
+            "statue",
+            "newyork",
+            "america",
+            "freedom"
+          ],
+          "gemini-flash-lite": [
+            "america",
+            "new york",
+            "freedom",
+            "symbol",
+            "landmark"
+          ],
+          "gpt-5": [
+            "statue",
+            "liberty",
+            "freedom",
+            "america",
+            "landmark"
+          ],
+          "llama-3.3-70b": [
+            "new",
+            "york",
+            "city",
+            "skyscraper",
+            "liberty"
+          ]
+        },
+        "common_all": [],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🗽：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🦄": {
+      "emoji": "🦄",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.257,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "unicorn",
+            "magical",
+            "rainbow",
+            "mythical",
+            "horn"
+          ],
+          "gemini-flash-lite": [
+            "myth",
+            "fantasy",
+            "horse",
+            "magic",
+            "horn"
+          ],
+          "gpt-5": [
+            "unicorn",
+            "magic",
+            "fantasy",
+            "rainbow",
+            "rare"
+          ],
+          "llama-3.3-70b": [
+            "mythical",
+            "dragon",
+            "fantasy",
+            "magic",
+            "unicorn"
+          ]
+        },
+        "common_all": [],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🦄：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🙏🏿": {
+      "emoji": "🙏🏿",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.257,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "pray",
+            "thanks",
+            "please",
+            "prayer",
+            "hands"
+          ],
+          "gemini-flash-lite": [
+            "pray",
+            "please",
+            "thank",
+            "hope",
+            "worship"
+          ],
+          "gpt-5": [
+            "prayer",
+            "thanks",
+            "please",
+            "hope",
+            "gratitude"
+          ],
+          "llama-3.3-70b": [
+            "prayer",
+            "hands",
+            "respect",
+            "gratitude",
+            "worship"
+          ]
+        },
+        "common_all": [],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🙏🏿：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🌈": {
+      "emoji": "🌈",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.245,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "rainbow",
+            "pride",
+            "colors",
+            "lgbt",
+            "sky"
+          ],
+          "gemini-flash-lite": [
+            "color",
+            "sky",
+            "rain",
+            "hope",
+            "spectrum"
+          ],
+          "gpt-5": [
+            "rainbow",
+            "pride",
+            "colorful",
+            "sky",
+            "hope"
+          ],
+          "llama-3.3-70b": [
+            "rainbow",
+            "colors",
+            "pride",
+            "happy",
+            "beauty"
+          ]
+        },
+        "common_all": [],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🌈：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🛐": {
+      "emoji": "🛐",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.243,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "worship",
+            "pray",
+            "religion",
+            "prayer",
+            "faith"
+          ],
+          "gemini-flash-lite": [
+            "worship",
+            "pray",
+            "religion",
+            "yoga",
+            "bow"
+          ],
+          "gpt-5": [
+            "worship",
+            "prayer",
+            "religion",
+            "faith",
+            "shrine"
+          ],
+          "llama-3.3-70b": [
+            "temple",
+            "japan",
+            "shrine",
+            "buddhist",
+            "zen"
+          ]
+        },
+        "common_all": [],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🛐：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "💯": {
+      "emoji": "💯",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.233,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "hundred",
+            "perfect",
+            "score",
+            "full",
+            "keepitreal"
+          ],
+          "gemini-flash-lite": [
+            "perfect",
+            "score",
+            "win",
+            "success",
+            "best"
+          ],
+          "gpt-5": [
+            "hundred",
+            "perfect",
+            "score",
+            "real",
+            "agree"
+          ],
+          "llama-3.3-70b": [
+            "perfect",
+            "best",
+            "great",
+            "awesome",
+            "excellent"
+          ]
+        },
+        "common_all": [
+          "perfect"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 💯：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "⭐": {
+      "emoji": "⭐",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.231,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "star",
+            "favorite",
+            "shine",
+            "bright",
+            "rating"
+          ],
+          "gemini-flash-lite": [
+            "sky",
+            "space",
+            "bright",
+            "wish",
+            "celebrity"
+          ],
+          "gpt-5": [
+            "star",
+            "favorite",
+            "shine",
+            "rating",
+            "night"
+          ],
+          "llama-3.3-70b": [
+            "star",
+            "famous",
+            "celebrity",
+            "shine",
+            "sparkle"
+          ]
+        },
+        "common_all": [],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 ⭐：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🕉️": {
+      "emoji": "🕉️",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.227,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "om",
+            "hindu",
+            "hinduism",
+            "religion",
+            "spiritual"
+          ],
+          "gemini-flash-lite": [
+            "hinduism",
+            "mantra",
+            "spiritual",
+            "peace",
+            "yoga"
+          ],
+          "gpt-5": [
+            "om",
+            "hinduism",
+            "spirituality",
+            "meditation",
+            "sacred"
+          ],
+          "llama-3.3-70b": [
+            "om",
+            "yoga",
+            "meditation",
+            "hindu",
+            "mantra"
+          ]
+        },
+        "common_all": [],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🕉️：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🧯": {
+      "emoji": "🧯",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.224,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "fire",
+            "extinguisher",
+            "safety",
+            "emergency",
+            "flame"
+          ],
+          "gemini-flash-lite": [
+            "fire",
+            "safety",
+            "extinguish",
+            "rescue",
+            "chemical"
+          ],
+          "gpt-5": [
+            "fire",
+            "extinguisher",
+            "safety",
+            "emergency",
+            "rescue"
+          ],
+          "llama-3.3-70b": [
+            "broom",
+            "sweep",
+            "clean",
+            "dust",
+            "mop"
+          ]
+        },
+        "common_all": [],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🧯：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "👯": {
+      "emoji": "👯",
+      "description": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。",
+      "cross_ai_cognition": {
+        "jaccard": 0.21,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "dancers",
+            "bunny",
+            "twins",
+            "party",
+            "girls"
+          ],
+          "gemini-flash-lite": [
+            "dance",
+            "party",
+            "girls",
+            "fun",
+            "performance"
+          ],
+          "gpt-5": [
+            "friends",
+            "twins",
+            "dance",
+            "party",
+            "bunny"
+          ],
+          "llama-3.3-70b": [
+            "friends",
+            "girls",
+            "women",
+            "sisters",
+            "buddies"
+          ]
+        },
+        "common_all": [],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 👯：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {},
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [],
+        "alternatives": []
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🫠": {
+      "emoji": "🫠",
+      "description": "Melting face — 4 家 AI 詮釋分歧（疲憊 vs 尷尬 vs 融化 vs 開心）",
+      "cross_ai_cognition": {
+        "jaccard": 0.204,
+        "tier": "ambiguous",
+        "models": {
+          "opus-4.6": [
+            "melting",
+            "melt",
+            "hot",
+            "tired",
+            "dying"
+          ],
+          "gemini-flash-lite": [
+            "melting",
+            "hot",
+            "sun",
+            "distress",
+            "heat"
+          ],
+          "gpt-5": [
+            "melting",
+            "awkward",
+            "embarrassed",
+            "overwhelmed",
+            "hot"
+          ],
+          "llama-3.3-70b": [
+            "melt",
+            "melting",
+            "ice",
+            "cold",
+            "frost"
+          ]
+        },
+        "common_all": [
+          "melting"
+        ],
+        "advisory": "各家 AI 解讀分歧大，不建議單獨代表明確語義，最好改用文字或更精確的 emoji。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🫠：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {
+        "summarization": {
+          "mitigation_required": "untested",
+          "mitigation_clause": null,
+          "prompt_template": "（這個 emoji 跨 AI 共識低，建議用文字代替）",
+          "evidence_backed": false
+        },
+        "classification": {
+          "mitigation_required": "untested",
+          "mitigation_clause": null,
+          "prompt_template": "（這個 emoji 跨 AI 共識低，建議用文字代替）",
+          "evidence_backed": false
+        }
+      },
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [
+          "any sentiment analysis",
+          "emotion labeling",
+          "user mood tagging"
+        ],
+        "alternatives": [
+          {
+            "emoji": "😩",
+            "reason": "如果是「疲憊」"
+          },
+          {
+            "emoji": "😅",
+            "reason": "如果是「尷尬笑」"
+          },
+          {
+            "emoji": "🥹",
+            "reason": "如果是「感動 / 哽咽」"
+          }
+        ]
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🪒": {
+      "emoji": "🪒",
+      "description": "刮鬍刀 — 跨 AI 詮釋分歧（衛生 vs 危險 vs 男性 grooming）",
+      "cross_ai_cognition": {
+        "jaccard": 0.194,
+        "tier": "vague",
+        "models": {
+          "opus-4.6": [
+            "razor",
+            "shave",
+            "blade",
+            "shaving",
+            "barber"
+          ],
+          "gemini-flash-lite": [
+            "shave",
+            "blade",
+            "sharp",
+            "cut",
+            "hair"
+          ],
+          "gpt-5": [
+            "razor",
+            "shave",
+            "blade",
+            "grooming",
+            "barber"
+          ],
+          "llama-3.3-70b": [
+            "hammer",
+            "tool",
+            "carpentry",
+            "wood",
+            "mallet"
+          ]
+        },
+        "common_all": [],
+        "advisory": "幾乎沒有共識，等同噪訊 — 絕對不要用它傳遞精確意義。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🪒：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {
+        "summarization": {
+          "mitigation_required": "untested",
+          "mitigation_clause": null,
+          "prompt_template": "（這個 emoji 跨 AI 共識低，建議用文字代替）",
+          "evidence_backed": false
+        },
+        "classification": {
+          "mitigation_required": "untested",
+          "mitigation_clause": null,
+          "prompt_template": "（這個 emoji 跨 AI 共識低，建議用文字代替）",
+          "evidence_backed": false
+        }
+      },
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [
+          "any abstract use",
+          "category hint"
+        ],
+        "alternatives": [
+          {
+            "emoji": "🧔",
+            "reason": "如果重點是「鬍鬚 / 男性」"
+          },
+          {
+            "emoji": "🛁",
+            "reason": "如果重點是「衛生 / 浴室」"
+          }
+        ]
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🚭": {
+      "emoji": "🚭",
+      "description": "禁菸標誌 — 但 4 家 AI 對 negation 的處理差異大",
+      "cross_ai_cognition": {
+        "jaccard": 0.192,
+        "tier": "vague",
+        "models": {
+          "opus-4.6": [
+            "nosmoking",
+            "smoking",
+            "ban",
+            "cigarette",
+            "prohibited"
+          ],
+          "gemini-flash-lite": [
+            "smoke",
+            "free",
+            "forbidden",
+            "health",
+            "cigarettes"
+          ],
+          "gpt-5": [
+            "smoking",
+            "ban",
+            "prohibited",
+            "warning",
+            "health"
+          ],
+          "llama-3.3-70b": [
+            "prohibited",
+            "forbidden",
+            "smoking",
+            "banned",
+            "restricted"
+          ]
+        },
+        "common_all": [],
+        "advisory": "幾乎沒有共識，等同噪訊 — 絕對不要用它傳遞精確意義。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🚭：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {
+        "summarization": {
+          "mitigation_required": "untested",
+          "mitigation_clause": null,
+          "prompt_template": "（這個 emoji 跨 AI 共識低，建議用文字代替）",
+          "evidence_backed": false
+        },
+        "classification": {
+          "mitigation_required": "untested",
+          "mitigation_clause": null,
+          "prompt_template": "（這個 emoji 跨 AI 共識低，建議用文字代替）",
+          "evidence_backed": false
+        }
+      },
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [
+          "any negation logic",
+          "policy / regulation tagging"
+        ],
+        "alternatives": [
+          {
+            "emoji": "🚬",
+            "reason": "如果是「吸菸」（無 negation）"
+          },
+          {
+            "emoji": "❌",
+            "reason": "用文字 + ❌ 比單獨 🚭 清楚"
+          }
+        ]
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🪜": {
+      "emoji": "🪜",
+      "description": "梯子 — 但跨 AI 詮釋分歧（爬升 vs 工具 vs 危險）",
+      "cross_ai_cognition": {
+        "jaccard": 0.185,
+        "tier": "vague",
+        "models": {
+          "opus-4.6": [
+            "ladder",
+            "climb",
+            "steps",
+            "rungs",
+            "height"
+          ],
+          "gemini-flash-lite": [
+            "climb",
+            "step",
+            "height",
+            "reach",
+            "upstairs"
+          ],
+          "gpt-5": [
+            "ladder",
+            "climb",
+            "step",
+            "height",
+            "rung"
+          ],
+          "llama-3.3-70b": [
+            "hammer",
+            "tool",
+            "carpentry",
+            "wood",
+            "mallet"
+          ]
+        },
+        "common_all": [],
+        "advisory": "幾乎沒有共識，等同噪訊 — 絕對不要用它傳遞精確意義。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🪜：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {
+        "summarization": {
+          "mitigation_required": "untested",
+          "mitigation_clause": null,
+          "prompt_template": "（這個 emoji 跨 AI 共識低，建議用文字代替）",
+          "evidence_backed": false
+        },
+        "classification": {
+          "mitigation_required": "untested",
+          "mitigation_clause": null,
+          "prompt_template": "（這個 emoji 跨 AI 共識低，建議用文字代替）",
+          "evidence_backed": false
+        }
+      },
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [
+          "any abstract metaphor use",
+          "career growth hint",
+          "progression label"
+        ],
+        "alternatives": [
+          {
+            "emoji": "📈",
+            "reason": "如果重點是「上升 / 進步」"
+          },
+          {
+            "emoji": "🪛",
+            "reason": "如果重點是「工具」"
+          }
+        ]
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    },
+    "🧿": {
+      "emoji": "🧿",
+      "description": "土耳其惡魔眼護身符（Nazar Boncuğu）— 但 Llama 把它看成「掃把」",
+      "cross_ai_cognition": {
+        "jaccard": 0.132,
+        "tier": "vague",
+        "models": {
+          "opus-4.6": [
+            "evileye",
+            "protection",
+            "amulet",
+            "blue",
+            "luck"
+          ],
+          "gemini-flash-lite": [
+            "evil eye",
+            "protection",
+            "turkish",
+            "amulet",
+            "ward"
+          ],
+          "gpt-5": [
+            "protection",
+            "eye",
+            "blue",
+            "evil",
+            "luck"
+          ],
+          "llama-3.3-70b": [
+            "broom",
+            "sweep",
+            "clean",
+            "dust",
+            "mess"
+          ]
+        },
+        "common_all": [],
+        "advisory": "幾乎沒有共識，等同噪訊 — 絕對不要用它傳遞精確意義。"
+      },
+      "prompt_safety": {
+        "verdict": "untested",
+        "b_raw": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "b2": {
+          "n": 0,
+          "mean": null,
+          "ci": null
+        },
+        "llm_instruction": "當 prompt 含 🧿：尚無實驗證據，建議先做 A/B 再決定。",
+        "note": "尚未進行 prompt hint 實驗"
+      },
+      "patterns": {
+        "summarization": {
+          "mitigation_required": "untested",
+          "mitigation_clause": null,
+          "prompt_template": "（這個 emoji 跨 AI 共識低，建議用文字代替）",
+          "evidence_backed": false
+        },
+        "classification": {
+          "mitigation_required": "untested",
+          "mitigation_clause": null,
+          "prompt_template": "（這個 emoji 跨 AI 共識低，建議用文字代替）",
+          "evidence_backed": false
+        }
+      },
+      "use_case_map": {
+        "recommended_topics": [],
+        "avoid_topics": [
+          "any LLM metadata use",
+          "search keyword",
+          "category hint"
+        ],
+        "alternatives": [
+          {
+            "emoji": "🪬",
+            "reason": "Hamsa 護身符更具體（但也要小心 jaccard）"
+          },
+          {
+            "emoji": "👁️",
+            "reason": "如果重點是「眼睛」抽象象徵"
+          },
+          {
+            "emoji": "🛡️",
+            "reason": "如果重點是「護身 / 保護」"
+          }
+        ]
+      },
+      "cross_language": {
+        "ja": {
+          "tested": false
+        },
+        "en": {
+          "tested": false
+        },
+        "zh-TW": {
+          "tested": false
+        },
+        "ko": {
+          "tested": false
+        }
+      }
+    }
+  }
+}

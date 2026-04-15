@@ -1,0 +1,35 @@
+{
+  "name": "emojigo-registry",
+  "version": "2.1.0",
+  "description": "Cross-model emoji compatibility + prompt-hint safety dataset for AI pipelines (97 emoji × 4 LLM, n=332 empirical judgments)",
+  "keywords": [
+    "emoji",
+    "llm",
+    "prompt-engineering",
+    "ai-metadata",
+    "summarization",
+    "anchoring-bias",
+    "emojigo"
+  ],
+  "license": "MIT",
+  "homepage": "https://emojigo.washinmura.jp/lookup/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tkman/emojigo-core.git"
+  },
+  "author": "tkman (Washinmura)",
+  "type": "module",
+  "exports": {
+    ".": "./data/emoji-registry.json",
+    "./data": "./data/emoji-registry.json",
+    "./types": "./types.d.ts"
+  },
+  "types": "./types.d.ts",
+  "files": [
+    "data/emoji-registry.json",
+    "types.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false
+}
